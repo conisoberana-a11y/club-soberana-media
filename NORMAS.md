@@ -323,3 +323,9 @@ Han empezado a seguirla muchos hombres y a dejarle comentarios. Coni quiere una 
 - «El copy tiene que tener puntos y aparte. No todo seguido y amontonado.» Cada frase (o idea) va en su propio párrafo, separado por una línea en blanco; el emoji se queda al final de la frase a la que acompaña; los hashtags, en un bloque aparte al final.
 - 1 dic: reescritos así todos los copys de la frase del día (pestaña Untitled, columna F) del 2 dic al 31 ene, incluida la fila 150 (31 dic). Ya salidos sin cambiar: hasta el 1 dic.
 - De paso se quitó «sola» en dos copys (18 y 28 dic), por la norma de Coni.
+
+## MÚSICA DE LA FRASE DEL DÍA (Coni, 1 dic 2026) — REGLA FIJA
+- Desde hoy, todas las frases del día llevan la música de la web de Coni (conisoberana.com, /audio/musica-fondo.mp3), no el sonido de pajaritos ni otra música.
+- Archivo: fondos-frase/musica/musica-fondo-web.mp3 (original) y fondos-frase/musica/frase-16s.m4a (16 s, volumen igualado, entrada suave y fundido final). frase_video.py y animar/montar.py la usan por defecto.
+- 1 dic: cambiada la música de todas las frases ya programadas (4, 6, 7, 8, 31 dic, 1 ene y las 18 animadas de Flow).
+- Los copys siguen la regla de puntos y aparte.

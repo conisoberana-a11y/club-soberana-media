@@ -38,7 +38,7 @@ def overlay(frame, pequeno, grande, orden, out, x=90, y=300, bloques=None, claro
     im.save(out)
 def main(a):
     v=a.get('video') or os.path.join(AQUI,'lentos',a['fondo']+'.mp4')
-    au=a.get('audio') or os.path.join(AQUI,'lentos',a['fondo']+'.m4a')
+    au=a.get('audio') or os.path.join(AQUI,'musica','frase-16s.m4a')  # música de conisoberana.com (regla de Coni, 1 dic)
     t=tempfile.mkdtemp(); fr=os.path.join(t,'f.png'); ov=os.path.join(t,'o.png')
     subprocess.run(['ffmpeg','-v','error','-y','-ss','0.5','-i',v,'-frames:v','1',fr],check=True)
     overlay(fr,a.get('pequeno',[]),a.get('grande',[]),a.get('orden','pequeno_arriba'),ov,x=a.get('x',90),y=a.get('y',300),bloques=a.get('bloques'),claro=a.get('claro'))
