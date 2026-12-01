@@ -318,3 +318,8 @@ Han empezado a seguirla muchos hombres y a dejarle comentarios. Coni quiere una 
 - Proceso: Flow (en la sesión «Fondos para frase del día», en el ordenador de Coni) genera 8 s → Drive «Fondos frase del día / Animados» → aquí se pasan a 16 s con minterpolate (animar/lentos/) → animar/montar.py pone la frase (textos.json) en la posición de posiciones.json, con los pajaritos de 05_lavanda.m4a → animar/final/ → URL raw fijada al commit en la columna L de Untitled.
 - Referencia aprobada: frase del 3 dic (tazas de té), con el texto arriba a la derecha sobre la cortina. Cada vídeo lleva el texto donde mejor se lee; se revisa el primer y el último fotograma.
 - Puntos de Flow: se renuevan el 17 de cada mes (19:53) y no se acumulan. 8 s = 24 puntos.
+
+## COPYS CON PUNTOS Y APARTE (Coni, 1 dic 2026)
+- «El copy tiene que tener puntos y aparte. No todo seguido y amontonado.» Cada frase (o idea) va en su propio párrafo, separado por una línea en blanco; el emoji se queda al final de la frase a la que acompaña; los hashtags, en un bloque aparte al final.
+- 1 dic: reescritos así todos los copys de la frase del día (pestaña Untitled, columna F) del 2 dic al 31 ene, incluida la fila 150 (31 dic). Ya salidos sin cambiar: hasta el 1 dic.
+- De paso se quitó «sola» en dos copys (18 y 28 dic), por la norma de Coni.
