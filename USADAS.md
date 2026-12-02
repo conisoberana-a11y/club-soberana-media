@@ -230,3 +230,6 @@ IMG_1598 (foto familiar con la nieta y el marido): NO_USAR salvo permiso expreso
 
 ## 2 dic 2026 — décimo lote (14 fotos + 2 vídeos, todo libre)
 Top de flecos con falda estampada junto al seto, blusa burdeos en la terraza (3 + vídeo; 9299 y 9295 con copa), túnica blanca y sombrero en la piscina (4, verano), vestido blanco de volantes en Zúrich (2 + vídeo; rótulo Beldona: recortar), prado con vacas y tabla de quesos (con copa), paseo del lago con americana negra (2), gimnasio en el espejo (logos visibles). Comprobado con dHash: ninguna repetida.
+
+## 2 dic 2026 — undécimo lote (11 fotos, todo libre)
+NAVIDAD en casa junto al árbol: vestido rojo (2335 y 2338, mismo momento) y vestido negro con cadena dorada (2124 y 2120). Anfiteatro romano iluminado con abrigo negro, brindis con vino tinto sobre mantel de lentejuelas (con copa: fin de año), vestido negro de brillo en el hotel de las palmeras (té con marca visible; retrato mirando), restaurante con copa (hombre al fondo: recortar), abrigo rosa con luz morada, capa negra con pantalón de encaje en el puerto. Comprobado con dHash: ninguna repetida.
