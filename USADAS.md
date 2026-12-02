@@ -193,3 +193,6 @@ Coni pidió quitar «Cené sola y fue precioso» porque se parecía a «salir so
 
 ## 25 nov: CORRECCIÓN «Lo di todo»
 - IMG_9473 (fuente), 4b1a79fe (plaza, gabardina) e IMG_0241 (banco con el móvil) NO estaban libres: ya salieron en «3 cosas», «Dejé 5 cosas» y el reel viral. Hay que rehacer el reel. Sigue programado en él solo IMG_0269 (sofá rojo).
+
+## 2 dic: reel de ChatGPT «Volver con calma» (30 nov) — NO publicado
+- ChatGPT preparó por su cuenta un reel con IMG_9754, IMG_9782, IMG_0183, IMG_9703 e IMG_8970 y se lo mandó a Coni por email (29 nov). Coni confirma que no se publicó: esas cinco fotos siguen LIBRES.
