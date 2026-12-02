@@ -214,3 +214,6 @@ Vestido marrón de punto (espejo del portal, olivo), mono marrón en la escalina
 Ya estaban en el banco del Plan 60 días y NO se dan de alta: IMG_6126 (= 13-noche-terraza-mano-pelo), IMG_6102 (= 15-noche-terraza-copa).
 IMG_6078 (mano en la barbilla) es del mismo momento que 14-noche-terraza-pensativa: se da de alta, pero no se usa en la misma pieza ni en semanas seguidas.
 Nota: la foto de la calle al sol llega como IMG_6035 en el envío; se guarda como IMG_6035b para no confundirla.
+
+## 2 dic 2026 — sexto lote (10 fotos + 6 vídeos, todo libre)
+Vestido largo de flores negro (fuente, paseo), prado de flores amarillas con ropa de deporte, capa negra con blusa de leopardo, americana morada en la ventana, vestido negro en la ventana (3, llegaron retocadas con Facetune por Coni; una con taza y luces de guirnalda), blusa de flores en el pasillo del hotel (2). Vídeos caminando: vestido marrón de punto, escultura del toro, pasarela de madera con el vestido de flores, pasillo con la blusa de flores (2), escalera de alfombra roja con gabardina. Comprobado con dHash: ninguna repetida.
