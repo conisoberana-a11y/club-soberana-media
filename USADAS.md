@@ -223,3 +223,7 @@ Montaña con nieve: balcón con americana blanca, té en el hotel, cena con copa
 
 ## 2 dic 2026 — octavo lote (16 fotos, todo libre)
 Americana morada en la ventana (IMG_4886, misma sesión que 4883), pasillo de casa con abrigo negro y botas altas, capa negra en el patio de flores, abrigo de pelo negro con rosa roja, cena con vestido negro asimétrico (3; 3098 con copa de cava), orilla del lago con abrigo y americana negra (5; 2776 lleva la marca del bolso visible y 2754 un rótulo: recortar), cena con blusa de terciopelo y lentejuelas (4; 2693 y 2692 casi iguales: usar solo una). Comprobado con dHash: ninguna repetida.
+
+## 2 dic 2026 — noveno lote (14 fotos + 1 vídeo)
+Americana roja (puerto y veleros 4, rosal, escultura del parque, pérgola de rosas 2, banco blanco de helechos, vídeo en el jardín), vestido negro en la balaustrada del invernadero, taxi amarillo con falda estampada (rótulos de marcas: recortar o no usar), cenas con copa (blusa de lazo, terraza tailandesa). IMG_9649 y 9644 casi iguales: usar solo una.
+IMG_1598 (foto familiar con la nieta y el marido): NO_USAR salvo permiso expreso de Coni.
