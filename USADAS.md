@@ -247,3 +247,6 @@ NO se da de alta: Facetune 15-03-2025 (vestido serpiente) = zurich-callejon-cami
 ## Reel Navidad «El primer regalo es para mí» — domingo 20 dic 18:30 (Coni publica, email el 19)
 Aprobado por Coni el 2 dic. Fotos usadas: IMG_5591, IMG_2338, IMG_5540, IMG_2124, IMG_5576, IMG_5544. Fila 51 de Programacion.
 IMG_2335 es del mismo momento que IMG_2338: no usarla en diciembre (además el archivo está girado de lado).
+
+## 2 dic 2026 — CORRECCIÓN del lote de lentejuelas (tercer lote)
+Los archivos de las fotos de lentejuelas y del hotel estaban cruzados con sus nombres (p. ej. «cocina-brindis» era la fuente). Se han recolocado para que cada nombre coincida con su contenido: 8643, 8644, 8704, 8724, 8744, 8747, 8757, 8767, 8975, 9001. 8733 estaba bien. 8644 lleva copa en la mesa (con_copa).
