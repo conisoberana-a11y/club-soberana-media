@@ -210,6 +210,7 @@ Sesión del vestido negro de volantes (calle de noche, muro rojo, barra de márm
 Ojo: IMG_8312 lleva el rótulo «MIDI & SOIR» al fondo; IMG_8513/8510/8503 tienen botellas en la barra (sin copa en mano).
 
 ## 2 dic 2026 — quinto lote (11 fotos + 2 vídeos nuevos, todo libre)
-Vestido marrón de punto (espejo del portal, olivo), mono marrón en la escalinata del castillo de noche, vestido paisley en el jardín del palacio (de pie y sentada), vestido de flores rojas (mesa y caminando), vestido negro en la piscina morada, terraza de noche (copa de vino mirando, gafas en mano), vestido marrón de tirantes por la calle al sol. Vídeos: terraza de noche con copa de vino (2), con_copa.
-Ya estaban en el banco del Plan 60 días y NO se dan de alta: IMG_6126 (= 13-noche-terraza-mano-pelo), IMG_6102 (= 15-noche-terraza-copa), IMG_6087 (= 14-noche-terraza-pensativa).
+Vestido marrón de punto (espejo del portal, olivo), mono marrón en la escalinata del castillo de noche, vestido paisley en el jardín del palacio (de pie y sentada), vestido de flores rojas (mesa y caminando), vestido negro en la piscina morada, terraza de noche (copa de vino mirando, gafas en mano, mano en la barbilla), vestido marrón de tirantes por la calle al sol. Vídeos: terraza de noche con copa de vino (2), con_copa.
+Ya estaban en el banco del Plan 60 días y NO se dan de alta: IMG_6126 (= 13-noche-terraza-mano-pelo), IMG_6102 (= 15-noche-terraza-copa).
+IMG_6078 (mano en la barbilla) es del mismo momento que 14-noche-terraza-pensativa: se da de alta, pero no se usa en la misma pieza ni en semanas seguidas.
 Nota: la foto de la calle al sol llega como IMG_6035 en el envío; se guarda como IMG_6035b para no confundirla.
