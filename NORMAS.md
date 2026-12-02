@@ -329,3 +329,17 @@ Han empezado a seguirla muchos hombres y a dejarle comentarios. Coni quiere una 
 - Archivo: fondos-frase/musica/musica-fondo-web.mp3 (original) y fondos-frase/musica/frase-16s.m4a (16 s, volumen igualado, entrada suave y fundido final). frase_video.py y animar/montar.py la usan por defecto.
 - 1 dic: cambiada la música de todas las frases ya programadas (4, 6, 7, 8, 31 dic, 1 ene y las 18 animadas de Flow).
 - Los copys siguen la regla de puntos y aparte.
+
+## DATOS PARA BUSCAR LOS 150.000 (Metricool, 2 dic)
+Las cifras van en este orden: reproducciones / % que lo salta en los 3 primeros segundos / segundos de visionado medio / compartidos.
+- Lo llevo igual: 26.387 / 18,7 % / 10,7 s / 12
+- Lujo 5 momentos: 17.782 / 21,9 % / 13,4 s / 37
+- Ya no era mi momento (3 cosas): 9.784 / 18,6 % / 10,5 s
+- 5 cosas que a los 35 no me atrevía: 5.543 / 20 %
+- Caprichos: 1.420. A los 61 hago 3 cosas: 1.825 en su segunda publicación.
+- Reels de frase o texto sin Coni en movimiento: 50-300 reproducciones, con un 60-80 % que los salta.
+
+Conclusiones:
+1. Todo lo que pasa de 5.000 cumple tres cosas: «A los 61» o «me dijeron» en el gancho, Coni favorecida desde el primer fotograma y una lista corta. Además, menos del 22 % lo salta.
+2. Para llegar a 150.000 hacen falta muchos más compartidos (ahora entre 12 y 37). El tema tiene que ser algo que una mujer le mande a su amiga: un prejuicio de la edad que las dos han oído.
+3. Siguiente paso, por este orden: series que continúen a las ganadoras («Me dijeron que ya no…» parte 2 y 3), un antes y ahora con foto suya de joven, Coni hablando a cámara, y pregunta de A o B en los comentarios para provocar respuestas. Cada reel nuevo se publica como «Reel de prueba».
