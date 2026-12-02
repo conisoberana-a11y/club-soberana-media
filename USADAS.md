@@ -250,3 +250,7 @@ IMG_2335 es del mismo momento que IMG_2338: no usarla en diciembre (además el a
 
 ## 2 dic 2026 — CORRECCIÓN del lote de lentejuelas (tercer lote)
 Los archivos de las fotos de lentejuelas y del hotel estaban cruzados con sus nombres (p. ej. «cocina-brindis» era la fuente). Se han recolocado para que cada nombre coincida con su contenido: 8643, 8644, 8704, 8724, 8744, 8747, 8757, 8767, 8975, 9001. 8733 estaba bien. 8644 lleva copa en la mesa (con_copa).
+
+## 2 dic 2026 — decimoquinto lote (5 fotos + 4 vídeos, todo libre)
+Restaurante del acuario con copa de vino, paso de cebra de noche con abrigo negro, TRONO rojo y dorado entre luces de Navidad con botas blancas, chaqueta de pelo crema ante la puerta del garaje, balcón de montaña con albornoz y taza (+ vídeo). Vídeos: vestido largo rosa plisado, camisa verde caminando por el garaje, playa al atardecer.
+PENDIENTE: Coni buscará fotos mejores con lentejuelas para el reel de fin de año (recordárselo el 10 dic).
