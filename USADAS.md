@@ -200,3 +200,5 @@ Coni pidió quitar «Cené sola y fue precioso» porque se parecía a «salir so
 ## 2 dic: 8 fotos NUEVAS de Coni (libres, comprobado que no repiten ninguna del banco)
 - Gimnasio: gym-espejo-maquina-smith-clever-fit, gym-espejo-rodilla-arriba, gym-espejo-cesped-camuflaje (mismo conjunto: camiseta negra y mallas de camuflaje).
 - Zúrich: zurich-rio-terraza-perfil-vestido-serpiente, zurich-callejon-caminando-vestido-serpiente (mismo vestido, dos escenas), zurich-puerta-madera-chaqueta-marron-vaquero, zurich-camisa-blanca-falda-estrellas, zurich-escaparate-blazer-raya-diplomatica.
+- (2 dic, segundo envío) estudio-azul-deportiva-agachada, estudio-azul-deportiva-sentada-IMG_0182 (fondo azul, ropa deportiva negra y fucsia): libres.
+- Vídeo gym-historia-montaje-dominadas-sentadilla.mp4 (12,5 s): es un montaje de historias con textos ya puestos («Sport Time 120 Kg», «Booty Workout») y un selfie con el logo del gimnasio. Solo son aprovechables los tramos sin texto (dominadas al principio). Pendiente de saber si ya salió como historia.
