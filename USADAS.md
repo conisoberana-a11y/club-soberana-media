@@ -217,3 +217,6 @@ Nota: la foto de la calle al sol llega como IMG_6035 en el envío; se guarda com
 
 ## 2 dic 2026 — sexto lote (10 fotos + 6 vídeos, todo libre)
 Vestido largo de flores negro (fuente, paseo), prado de flores amarillas con ropa de deporte, capa negra con blusa de leopardo, americana morada en la ventana, vestido negro en la ventana (3, llegaron retocadas con Facetune por Coni; una con taza y luces de guirnalda), blusa de flores en el pasillo del hotel (2). Vídeos caminando: vestido marrón de punto, escultura del toro, pasarela de madera con el vestido de flores, pasillo con la blusa de flores (2), escalera de alfombra roja con gabardina. Comprobado con dHash: ninguna repetida.
+
+## 2 dic 2026 — séptimo lote (16 fotos, todo libre)
+Montaña con nieve: balcón con americana blanca, té en el hotel, cena con copa de vino tinto, copa de cava ante el espejo (IMG_4111 y 4112 casi iguales: usar solo una), ventanal con nieve y vestido negro asimétrico (Facetune de Coni), blusa verde (pasillo y copa de vino), albornoz en el balcón nevado (3, con vaso de agua), habitación con botas altas. Valencia, Ciudad de las Artes (4). con_copa: 4160, 4111, 4112, 4016. Comprobado con dHash: ninguna repetida.
