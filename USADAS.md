@@ -196,3 +196,7 @@ Coni pidió quitar «Cené sola y fue precioso» porque se parecía a «salir so
 
 ## 2 dic: reel de ChatGPT «Volver con calma» (30 nov) — NO publicado
 - ChatGPT preparó por su cuenta un reel con IMG_9754, IMG_9782, IMG_0183, IMG_9703 e IMG_8970 y se lo mandó a Coni por email (29 nov). Coni confirma que no se publicó: esas cinco fotos siguen LIBRES.
+
+## 2 dic: 8 fotos NUEVAS de Coni (libres, comprobado que no repiten ninguna del banco)
+- Gimnasio: gym-espejo-maquina-smith-clever-fit, gym-espejo-rodilla-arriba, gym-espejo-cesped-camuflaje (mismo conjunto: camiseta negra y mallas de camuflaje).
+- Zúrich: zurich-rio-terraza-perfil-vestido-serpiente, zurich-callejon-caminando-vestido-serpiente (mismo vestido, dos escenas), zurich-puerta-madera-chaqueta-marron-vaquero, zurich-camisa-blanca-falda-estrellas, zurich-escaparate-blazer-raya-diplomatica.
