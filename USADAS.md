@@ -243,3 +243,7 @@ Sesión del lago en beige (13 fotos: piedras, árbol, tocón con musgo, camino c
 ## 2 dic 2026 — decimocuarto lote (13 fotos + 2 vídeos, todo libre)
 Conjunto de lunares en Zúrich (5 más, muchos rótulos: recortar), organza negra junto al mural, probador con abrigo negro, NAVIDAD en casa (sofá rojo con luces, vino tinto), sillón con manta blanca y vino blanco, árbol dorado del restaurante con falda blanca (3) y cena con vino tinto. Vídeos de fin de año: cena con velas y mantel de lentejuelas, vestido largo negro de brillo con copa.
 NO se da de alta: Facetune 15-03-2025 (vestido serpiente) = zurich-callejon-caminando-vestido-serpiente, ya en el banco.
+
+## Reel Navidad «El primer regalo es para mí» — domingo 20 dic 18:30 (Coni publica, email el 19)
+Aprobado por Coni el 2 dic. Fotos usadas: IMG_5591, IMG_2338, IMG_5540, IMG_2124, IMG_5576, IMG_5544. Fila 51 de Programacion.
+IMG_2335 es del mismo momento que IMG_2338: no usarla en diciembre (además el archivo está girado de lado).
