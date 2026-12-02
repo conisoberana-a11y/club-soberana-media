@@ -236,3 +236,6 @@ NAVIDAD en casa junto al árbol: vestido rojo (2335 y 2338, mismo momento) y ves
 
 ## 2 dic 2026 — duodécimo lote (16 fotos, todo libre)
 Conjunto negro de encaje (pantalán con veleros, parque, coche negro con gasolinera al fondo: recortar, y 3 en casa), camisa rosa con gafas de espejo al sol (8 retratos muy parecidos: usar como mucho 2 o 3 y nunca seguidos), camisa rosa y pantalón blanco bajo el sauce (8201 y 8197 casi iguales: solo una). IMG_8345b: mismo número que la del sillón amarillo, otra foto. Comprobado con dHash: ninguna repetida.
+
+## 2 dic 2026 — decimotercer lote (16 fotos, todo libre)
+Sesión del lago en beige (13 fotos: piedras, árbol, tocón con musgo, camino con chaqueta de pelo, pasarela con barcas; no más de 3 por pieza; 7480/7467 casi iguales; 7510 y 7503 con ella desenfocada), escalera con vestido coral y sombrero, escalera con vestido de leopardo, conjunto de lunares en un callejón de Zúrich (muchos rótulos: recortar o no usar). Comprobado con dHash: ninguna repetida.
