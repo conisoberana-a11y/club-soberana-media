@@ -239,3 +239,7 @@ Conjunto negro de encaje (pantalán con veleros, parque, coche negro con gasolin
 
 ## 2 dic 2026 — decimotercer lote (16 fotos, todo libre)
 Sesión del lago en beige (13 fotos: piedras, árbol, tocón con musgo, camino con chaqueta de pelo, pasarela con barcas; no más de 3 por pieza; 7480/7467 casi iguales; 7510 y 7503 con ella desenfocada), escalera con vestido coral y sombrero, escalera con vestido de leopardo, conjunto de lunares en un callejón de Zúrich (muchos rótulos: recortar o no usar). Comprobado con dHash: ninguna repetida.
+
+## 2 dic 2026 — decimocuarto lote (13 fotos + 2 vídeos, todo libre)
+Conjunto de lunares en Zúrich (5 más, muchos rótulos: recortar), organza negra junto al mural, probador con abrigo negro, NAVIDAD en casa (sofá rojo con luces, vino tinto), sillón con manta blanca y vino blanco, árbol dorado del restaurante con falda blanca (3) y cena con vino tinto. Vídeos de fin de año: cena con velas y mantel de lentejuelas, vestido largo negro de brillo con copa.
+NO se da de alta: Facetune 15-03-2025 (vestido serpiente) = zurich-callejon-caminando-vestido-serpiente, ya en el banco.
