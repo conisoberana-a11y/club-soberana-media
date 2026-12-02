@@ -204,3 +204,7 @@ Coni pidió quitar «Cené sola y fue precioso» porque se parecía a «salir so
 - Vídeo gym-historia-montaje-dominadas-sentadilla.mp4 (12,5 s): es un montaje de historias con textos ya puestos («Sport Time 120 Kg», «Booty Workout») y un selfie con el logo del gimnasio. Solo son aprovechables los tramos sin texto (dominadas al principio). Pendiente de saber si ya salió como historia.
 - (2 dic, tercer envío) 15 fotos nuevas, libres: probador terciopelo negro (IMG_1052), patio con flores y capa negra (IMG_0853), vestido blanco en el centro comercial (IMG_0533), escaleras de Laufen con abrigo negro (IMG_9863), noche en el hotel con vestido chaleco (IMG_8757 jardín, IMG_8744 piscina), vestido de lentejuelas negro (IMG_8747 fuente, IMG_8733/8643/8644/9001 taburete, IMG_8724/8704 abanico, IMG_8975/8767 cocina con cava). Varias llevan copa: solo cuando el tema lo pida (Navidad, brindis de fin de año).
 - IMG_9785 (bosque con setas, chaqueta burdeos) YA estaba en el banco como bb955b9b y salió el 21 nov: no se vuelve a usar.
+
+## 2 dic 2026 — cuarto lote (11 fotos + 5 vídeos, todo libre)
+Sesión del vestido negro de volantes (calle de noche, muro rojo, barra de mármol, ángel de piedra), falda amarilla leyendo (sofá terraza, sillón amarillo), pantalón verde de noche. Vídeos: ángel de piedra, sillón amarillo (2), paseo de fuentes, terraza de café. Comprobado con dHash: ninguna repetida.
+Ojo: IMG_8312 lleva el rótulo «MIDI & SOIR» al fondo; IMG_8513/8510/8503 tienen botellas en la barra (sin copa en mano).
