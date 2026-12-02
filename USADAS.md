@@ -220,3 +220,6 @@ Vestido largo de flores negro (fuente, paseo), prado de flores amarillas con rop
 
 ## 2 dic 2026 — séptimo lote (16 fotos, todo libre)
 Montaña con nieve: balcón con americana blanca, té en el hotel, cena con copa de vino tinto, copa de cava ante el espejo (IMG_4111 y 4112 casi iguales: usar solo una), ventanal con nieve y vestido negro asimétrico (Facetune de Coni), blusa verde (pasillo y copa de vino), albornoz en el balcón nevado (3, con vaso de agua), habitación con botas altas. Valencia, Ciudad de las Artes (4). con_copa: 4160, 4111, 4112, 4016. Comprobado con dHash: ninguna repetida.
+
+## 2 dic 2026 — octavo lote (16 fotos, todo libre)
+Americana morada en la ventana (IMG_4886, misma sesión que 4883), pasillo de casa con abrigo negro y botas altas, capa negra en el patio de flores, abrigo de pelo negro con rosa roja, cena con vestido negro asimétrico (3; 3098 con copa de cava), orilla del lago con abrigo y americana negra (5; 2776 lleva la marca del bolso visible y 2754 un rótulo: recortar), cena con blusa de terciopelo y lentejuelas (4; 2693 y 2692 casi iguales: usar solo una). Comprobado con dHash: ninguna repetida.
