@@ -233,3 +233,6 @@ Top de flecos con falda estampada junto al seto, blusa burdeos en la terraza (3 
 
 ## 2 dic 2026 — undécimo lote (11 fotos, todo libre)
 NAVIDAD en casa junto al árbol: vestido rojo (2335 y 2338, mismo momento) y vestido negro con cadena dorada (2124 y 2120). Anfiteatro romano iluminado con abrigo negro, brindis con vino tinto sobre mantel de lentejuelas (con copa: fin de año), vestido negro de brillo en el hotel de las palmeras (té con marca visible; retrato mirando), restaurante con copa (hombre al fondo: recortar), abrigo rosa con luz morada, capa negra con pantalón de encaje en el puerto. Comprobado con dHash: ninguna repetida.
+
+## 2 dic 2026 — duodécimo lote (16 fotos, todo libre)
+Conjunto negro de encaje (pantalán con veleros, parque, coche negro con gasolinera al fondo: recortar, y 3 en casa), camisa rosa con gafas de espejo al sol (8 retratos muy parecidos: usar como mucho 2 o 3 y nunca seguidos), camisa rosa y pantalón blanco bajo el sauce (8201 y 8197 casi iguales: solo una). IMG_8345b: mismo número que la del sillón amarillo, otra foto. Comprobado con dHash: ninguna repetida.
