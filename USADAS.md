@@ -227,3 +227,6 @@ Americana morada en la ventana (IMG_4886, misma sesión que 4883), pasillo de ca
 ## 2 dic 2026 — noveno lote (14 fotos + 1 vídeo)
 Americana roja (puerto y veleros 4, rosal, escultura del parque, pérgola de rosas 2, banco blanco de helechos, vídeo en el jardín), vestido negro en la balaustrada del invernadero, taxi amarillo con falda estampada (rótulos de marcas: recortar o no usar), cenas con copa (blusa de lazo, terraza tailandesa). IMG_9649 y 9644 casi iguales: usar solo una.
 IMG_1598 (foto familiar con la nieta y el marido): NO_USAR salvo permiso expreso de Coni.
+
+## 2 dic 2026 — décimo lote (14 fotos + 2 vídeos, todo libre)
+Top de flecos con falda estampada junto al seto, blusa burdeos en la terraza (3 + vídeo; 9299 y 9295 con copa), túnica blanca y sombrero en la piscina (4, verano), vestido blanco de volantes en Zúrich (2 + vídeo; rótulo Beldona: recortar), prado con vacas y tabla de quesos (con copa), paseo del lago con americana negra (2), gimnasio en el espejo (logos visibles). Comprobado con dHash: ninguna repetida.
