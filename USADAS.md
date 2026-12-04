@@ -254,3 +254,6 @@ Los archivos de las fotos de lentejuelas y del hotel estaban cruzados con sus no
 ## 2 dic 2026 — decimoquinto lote (5 fotos + 4 vídeos, todo libre)
 Restaurante del acuario con copa de vino, paso de cebra de noche con abrigo negro, TRONO rojo y dorado entre luces de Navidad con botas blancas, chaqueta de pelo crema ante la puerta del garaje, balcón de montaña con albornoz y taza (+ vídeo). Vídeos: vestido largo rosa plisado, camisa verde caminando por el garaje, playa al atardecer.
 PENDIENTE: Coni buscará fotos mejores con lentejuelas para el reel de fin de año (recordárselo el 10 dic).
+
+## Reel «Me dijeron que ya no se lleva – Parte 2» — domingo 7 dic 18:30 (Coni publica, email el 6)
+Aprobado por Coni el 4 dic. Pregunta final elegida por ella: «¿Minifalda a los 61: sí o no? Dímelo sincera.» Fila 30 de Programacion (sustituye al antiguo «Mi plan favorito de invierno»). Fotos: IMG_4480, IMG_3377, IMG_6854, IMG_8736, IMG_5045, IMG_3140. Medir a las 48 h (9 dic).
