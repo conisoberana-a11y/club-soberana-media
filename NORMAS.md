@@ -354,3 +354,17 @@ Conclusiones:
 - En cada escena del reel, la parte que se quiere remarcar va en el dorado de la marca (232,168,90) y más grande (unos 80-84 px). El resto va en blanco, a 62-64 px, con la misma letra (Lora).
 - Se hace con dos capas por escena en el JSON de scripts_formula.py: primero la blanca y debajo la dorada (auto false, y fija). Modelo: reels-sin-musica/mimomento3.json.
 - Si el fondo es muy claro o dorado, comprobar que el dorado se lee bien.
+
+## CIERRE DE LA SESIÓN «PLAN 60 DÍAS» (4 dic): Retomamos lo lleva todo
+- Pendientes del traspaso, resueltos:
+  1. El reel «ya no era mi momento para 3 cosas» (fila 46) ya se publicó el 16 nov y llevaba «salir de noche». Se ha hecho uno nuevo con la frase aprobada, «Pasear sin destino, solo para disfrutar», para el 13 dic (fila 52).
+  2. Los reels del 23 al 30 nov (filas 22-26) quedan como «No publicado: fecha pasada». Sus temas se pueden rehacer más adelante con piezas nuevas.
+  3. Navidad: hay un solo recordatorio el 15 dic. Se ha borrado el antiguo de la sesión que se cierra y se ha desactivado el duplicado de esta.
+  4. Colaboración con otra creadora: espera a que Coni elija la primera (621 seguidoras en Instagram; el objetivo era 450).
+  5. Cada reel se mide a las 24 h: reproducciones, tiempo medio, % que lo salta en 3 s y seguidores nuevos.
+- Normas confirmadas:
+  - Nada se publica sin música.
+  - Instagram y Facebook solo por Make y GitHub; Metricool solo para TikTok.
+  - Carruseles solo con fotos reales de Coni.
+  - Sin «sola», sin círculos ni directos mensuales.
+  - La pierna no es problema.
