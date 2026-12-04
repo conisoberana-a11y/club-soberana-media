@@ -260,3 +260,6 @@ Aprobado por Coni el 4 dic. Pregunta final elegida por ella: «¿Minifalda a los
 
 ## Reel «Lo que nadie te cuenta de cumplir 60» — miércoles 9 dic 18:30 (Coni publica, email el 8)
 Aprobado por Coni el 4 dic. Fila 31 de Programacion (sustituye al antiguo «El verano que llevo dentro»). Vídeo IMG_8252 (fuentes) y fotos IMG_9655, IMG_7415, IMG_3984, IMG_9649. Medir el 11 dic.
+
+## Reel «Ya no era mi momento para 3 cosas» (versión nueva) — domingo 13 dic 18:30 (Coni publica, email el 12)
+Aprobado por Coni el 4 dic. Fila 52 de Programacion. Piezas: B03753ED, IMG_7385, vídeo c34915c0 (vestido rosa), IMG_6671, IMG_6663. La versión antigua (fila 46, vídeos 83/87/85/88 y foto 38) ya se publicó el 16 nov y además llevaba «salir de noche»: no se publica.

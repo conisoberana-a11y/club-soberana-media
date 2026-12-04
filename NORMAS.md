@@ -349,3 +349,8 @@ Conclusiones:
 - El 4 dic se publicó la lavanda (05_lavanda) con solo el movimiento de cámara, y a Coni no le gustó. 05_lavanda y 02_lino no se vuelven a usar como fondo.
 - Fondos válidos: 07_mar (olas), 01_taza (vapor), 04_cortina (cortina al viento) y las animaciones de Flow que tengan movimiento natural. Antes de programar, revisar tres fotogramas (1, 8 y 15 s).
 - 8 dic: el fondo de lino se cambia por la cortina al viento.
+
+## REGLA FIJA (4 dic, Coni): FRASE CLAVE EN DORADO Y MÁS GRANDE
+- En cada escena del reel, la parte que se quiere remarcar va en el dorado de la marca (232,168,90) y más grande (unos 80-84 px). El resto va en blanco, a 62-64 px, con la misma letra (Lora).
+- Se hace con dos capas por escena en el JSON de scripts_formula.py: primero la blanca y debajo la dorada (auto false, y fija). Modelo: reels-sin-musica/mimomento3.json.
+- Si el fondo es muy claro o dorado, comprobar que el dorado se lee bien.
