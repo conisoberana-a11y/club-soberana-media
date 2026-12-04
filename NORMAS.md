@@ -343,3 +343,9 @@ Conclusiones:
 1. Todo lo que pasa de 5.000 cumple tres cosas: «A los 61» o «me dijeron» en el gancho, Coni favorecida desde el primer fotograma y una lista corta. Además, menos del 22 % lo salta.
 2. Para llegar a 150.000 hacen falta muchos más compartidos (ahora entre 12 y 37). El tema tiene que ser algo que una mujer le mande a su amiga: un prejuicio de la edad que las dos han oído.
 3. Siguiente paso, por este orden: series que continúen a las ganadoras («Me dijeron que ya no…» parte 2 y 3), un antes y ahora con foto suya de joven, Coni hablando a cámara, y pregunta de A o B en los comentarios para provocar respuestas. Cada reel nuevo se publica como «Reel de prueba».
+
+## REGLA FIJA (4 dic, Coni): EL FONDO DE LA FRASE TIENE QUE MOVERSE DE VERDAD
+- El movimiento debe ser natural y estar en la escena: la lavanda meciéndose con el viento, la cortina volando, las olas, el vapor de la taza. Que la cámara avance sobre una imagen quieta NO cuenta como movimiento.
+- El 4 dic se publicó la lavanda (05_lavanda) con solo el movimiento de cámara, y a Coni no le gustó. 05_lavanda y 02_lino no se vuelven a usar como fondo.
+- Fondos válidos: 07_mar (olas), 01_taza (vapor), 04_cortina (cortina al viento) y las animaciones de Flow que tengan movimiento natural. Antes de programar, revisar tres fotogramas (1, 8 y 15 s).
+- 8 dic: el fondo de lino se cambia por la cortina al viento.
