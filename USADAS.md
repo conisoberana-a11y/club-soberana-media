@@ -263,3 +263,6 @@ Aprobado por Coni el 4 dic. Fila 31 de Programacion (sustituye al antiguo «El v
 
 ## Reel «Ya no era mi momento para 3 cosas» (versión nueva) — domingo 13 dic 18:30 (Coni publica, email el 12)
 Aprobado por Coni el 4 dic. Fila 52 de Programacion. Piezas: B03753ED, IMG_7385, vídeo c34915c0 (vestido rosa), IMG_6671, IMG_6663. La versión antigua (fila 46, vídeos 83/87/85/88 y foto 38) ya se publicó el 16 nov y además llevaba «salir de noche»: no se publica.
+
+## 5 dic 2026 — lote de Navidad (3 fotos + 8 vídeos, todo libre)
+Mercado de Navidad junto al lago, de noche: Coni con bufanda junto al reno de luces y el árbol (foto IMG_1363 y vídeos 1368, 1373 y, el mejor, 1379, caminando hacia cámara). Vídeos y fotos de ambiente sin Coni: barco iluminado en morado, muelle con el muñeco de jengibre, puestos y gente del mercado (con desconocidos: solo como ambiente). Rótulo KARMA en los del reno: recortar. En el texto no se habla de salir de noche. Comprobado con dHash: ninguna repetida.
