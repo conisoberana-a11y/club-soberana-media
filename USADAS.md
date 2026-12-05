@@ -266,3 +266,7 @@ Aprobado por Coni el 4 dic. Fila 52 de Programacion. Piezas: B03753ED, IMG_7385,
 
 ## 5 dic 2026 — lote de Navidad (3 fotos + 8 vídeos, todo libre)
 Mercado de Navidad junto al lago, de noche: Coni con bufanda junto al reno de luces y el árbol (foto IMG_1363 y vídeos 1368, 1373 y, el mejor, 1379, caminando hacia cámara). Vídeos y fotos de ambiente sin Coni: barco iluminado en morado, muelle con el muñeco de jengibre, puestos y gente del mercado (con desconocidos: solo como ambiente). Rótulo KARMA en los del reno: recortar. En el texto no se habla de salir de noche. Comprobado con dHash: ninguna repetida.
+
+## 5 dic 2026 — segundo lote de Navidad (9 vídeos) y CORRECCIÓN de nombres
+Los nombres de los 8 vídeos del primer lote estaban cruzados y se han corregido. El mejor es IMG_1368, Coni caminando con la bufanda. Coni junto al reno: 1367 y 1369. Ambiente: 1371, 1375 (barco), 1379, 1382; 1373 son bombones con dependientas.
+Lote nuevo (sin Coni, ambiente del mercado): 1385, 1387 (caras en primer plano, no usar), 1388 (lago), 1389 (casitas de luz), 1390 (tiovivo), 1393 (belén), 1394 (cascanueces), 1395 (adornos), 1396 (noria).
