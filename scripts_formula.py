@@ -132,6 +132,13 @@ for i,s in enumerate(segs):
         else:
             sz,_,bh=fit(o,o.get('size',62)); yy=min(max(o.get('y',270),270),1500-bh); al=o.get('align','left')
         box(o['lines'],png,sz,o.get('sub'),yy,al)
+        if o.get('raya'):
+            # rayita dorada fina que separa la frase blanca de la dorada (Coni, 5 dic)
+            _im=Image.open(png); _d=ImageDraw.Draw(_im)
+            _bw,_=box(o['lines'],None,sz,o.get('sub'),0,'left',measure=True)
+            _x0=130 if al=='left' else (int(880-_bw) if al=='right' else int(130+(750-_bw)/2))
+            _cx=_x0+_bw/2 if al=='center' else _x0+70
+            _d.line((_cx-70,yy-8,_cx+70,yy-8),fill=(0,0,0,110),width=5); _d.line((_cx-70,yy-10,_cx+70,yy-10),fill=(214,178,104,250),width=3); _im.save(png)
         ins+=['-loop','1','-t',f"{t:.2f}",'-i',png]
         a=s['_t0']+o.get('from',0); b=s['_t0']+o.get('to',s['_dur'])
         fc.append(f"[{cur}][{k}:v]overlay=0:0:enable='between(t,{a:.2f},{b:.2f})'[v{k}]"); cur=f'v{k}'; k+=1
