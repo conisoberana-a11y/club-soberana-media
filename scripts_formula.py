@@ -125,7 +125,7 @@ fc.append(''.join(f'[c{i}]' for i in range(n))+f'concat=n={n}:v=1:a=0[base]')
 cur='base'; k=n
 for i,s in enumerate(segs):
     for j,o in enumerate(s.get('overlays',[])):
-        png=S+f"formula/ov_{i}_{j}.png"
+        png=S+f"formula/ov_{os.path.basename(out)}_{i}_{j}.png"  # único por reel: dos montajes a la vez no se pisan
         a0=o.get('from',0); b0=o.get('to',s['_dur'])
         if o.get('auto',True):
             sz,yy,al,fz=place(o,s,a0,b0); print(f'seg{i} ov{j}: face={None if fz is None else tuple(int(v) for v in fz)} -> y={yy} {al} size={sz}')
