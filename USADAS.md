@@ -270,3 +270,7 @@ Mercado de Navidad junto al lago, de noche: Coni con bufanda junto al reno de lu
 ## 5 dic 2026 — segundo lote de Navidad (9 vídeos) y CORRECCIÓN de nombres
 Los nombres de los 8 vídeos del primer lote estaban cruzados y se han corregido. El mejor es IMG_1368, Coni caminando con la bufanda. Coni junto al reno: 1367 y 1369. Ambiente: 1371, 1375 (barco), 1379, 1382; 1373 son bombones con dependientas.
 Lote nuevo (sin Coni, ambiente del mercado): 1385, 1387 (caras en primer plano, no usar), 1388 (lago), 1389 (casitas de luz), 1390 (tiovivo), 1393 (belén), 1394 (cascanueces), 1395 (adornos), 1396 (noria).
+
+## Programados el 6 dic (Coni publica, email el día antes)
+- Sábado 12 dic 11:00 — «Lo que me sostiene» (fila 33): IMG_4231, vídeo IMG_8350, IMG_2778, IMG_4887, IMG_6440.
+- Miércoles 16 dic 18:30 — «La Navidad me sigue haciendo ilusión» (fila 35): vídeos IMG_1368, 1390, 1395, 1393, 1389 y foto IMG_1363 (recorte 9x16).
