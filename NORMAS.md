@@ -374,3 +374,8 @@ Conclusiones:
 - Los «Reels de prueba» solo funcionan con contenido claramente distinto. Una serie («Parte 2») o un reel con el mismo gancho que otro publicado se publica como reel NORMAL, no de prueba.
 - En cada reel de prueba hay que cambiar el primer fotograma (mejor un vídeo de Coni en movimiento que una foto con texto), el gancho y la colocación del texto respecto a reels anteriores.
 - Ojo con el reel del 13 dic: su gancho («Me dijeron que a los 61 ya no era mi momento para 3 cosas») es igual al de un reel publicado el 16 nov. Se ha propuesto a Coni cambiar el gancho o publicarlo como reel normal.
+
+## REGLA FIJA (6 dic, Coni): VOZ SEGURA, SIN «ME DIJERON»
+- Nada de ganchos del tipo «Me dijeron que a los 61 esto ya no…» ni «A los 61 me dijeron que no podía…». Suena a que se lo dicen a ella, y además ya está muy visto en la cuenta.
+- Se habla desde la seguridad de Coni: «Esto es lo que hago a los 61», «A los 61 hay 3 cosas que no pienso dejar de hacer», «Si tienes 61, esto es para ti».
+- Las preguntas finales también: nada de «¿qué te dijeron a ti…?». Mejor «¿Y tú, cuál de las tres no dejarías nunca?».
