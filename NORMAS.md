@@ -368,3 +368,9 @@ Conclusiones:
   - Carruseles solo con fotos reales de Coni.
   - Sin «sola», sin círculos ni directos mensuales.
   - La pierna no es problema.
+
+## AVISO DE INSTAGRAM (6 dic): «Este reel de prueba no tendrá mucho alcance: se parece a otro que compartiste»
+- Le pasó a la parte 2 de «Me dijeron que ya no se lleva»: mismo título, misma plantilla y mismo tipo de texto que «Lo llevo igual» (26.000 visualizaciones).
+- Los «Reels de prueba» solo funcionan con contenido claramente distinto. Una serie («Parte 2») o un reel con el mismo gancho que otro publicado se publica como reel NORMAL, no de prueba.
+- En cada reel de prueba hay que cambiar el primer fotograma (mejor un vídeo de Coni en movimiento que una foto con texto), el gancho y la colocación del texto respecto a reels anteriores.
+- Ojo con el reel del 13 dic: su gancho («Me dijeron que a los 61 ya no era mi momento para 3 cosas») es igual al de un reel publicado el 16 nov. Se ha propuesto a Coni cambiar el gancho o publicarlo como reel normal.
