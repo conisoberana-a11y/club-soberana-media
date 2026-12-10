@@ -280,3 +280,7 @@ Lote nuevo (sin Coni, ambiente del mercado): 1385, 1387 (caras en primer plano, 
 - 13 dic: IMG_1375 (barco iluminado en el lago)
 - 14 dic: IMG_1496 (balcón de montaña, albornoz)
 - 15 dic: IMG_1379 (luces del mercado)
+
+## 10 dic: reels emotivos de Navidad
+- Reel 1 «Lo que de verdad me importa» (aprobado 10 dic, viernes 18 dic 18:30): F1620, vídeo IMG_6054, IMG_4199, F1611, IMG_3153.
+- Reel 2 «Carta a la mujer que fui en otras Navidades» (pendiente de aprobación, lunes 21 dic 18:30): IMG_3995, IMG_6006, IMG_2667, IMG_2120, F0409 (reservadas).
