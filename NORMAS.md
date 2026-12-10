@@ -385,6 +385,6 @@ Conclusiones:
 - Cada fondo (vídeo o imagen) se usa UNA sola vez en toda la cuenta. Los 7 fondos fijos de fondos-frase/lentos/ (taza, lino, jarrón, cortina, lavanda, bosque y mar) ya están publicados y NO se vuelven a usar.
 - Fondos válidos desde ahora: las animaciones de Flow propias de cada día (animar/final/, una por fecha) o vídeos reales de Coni del banco con movimiento natural (luces, agua, gente paseando, ella caminando), marcados después como «usada» en el registro y en USADAS.md.
 - Antes de programar una frase, comparar su fondo con TODAS las frases ya publicadas o programadas (fotograma de los 8 s). Si se parece, se cambia.
-- Con vídeo del banco: se pasa a 16 s (minterpolate), se limpia y se aviva el color, se oscurece suave la parte de arriba con un degradado y el texto va en crema. Comprobar que se lee y que no tapa la cara.
+- Con vídeo del banco: se pasa a 16 s (minterpolate), se limpia y se aviva el color, se oscurece suave la parte de arriba con un degradado (fondos-frase/degradado-arriba.png) y el texto va en crema. Comprobar que se lee y que no tapa la cara.
 - 11, 13, 14 y 15 dic rehechos así: reno con Coni (IMG_1369), barco iluminado en el lago (IMG_1375), balcón de montaña en albornoz (IMG_1496) y luces del mercado (IMG_1379).
 - PENDIENTE: 31 dic (mar) y 1 ene (taza) repiten fondo. Rehacer antes del 29 dic con fondos nuevos de calidad (lo ideal, una animación de Flow nueva para cada uno).
