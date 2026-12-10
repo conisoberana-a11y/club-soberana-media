@@ -274,3 +274,9 @@ Lote nuevo (sin Coni, ambiente del mercado): 1385, 1387 (caras en primer plano, 
 ## Programados el 6 dic (Coni publica, email el día antes)
 - Sábado 12 dic 11:00 — «Lo que me sostiene» (fila 33): IMG_4231, vídeo IMG_8350, IMG_2778, IMG_4887, IMG_6440.
 - Miércoles 16 dic 18:30 — «La Navidad me sigue haciendo ilusión» (fila 35): vídeos IMG_1368, 1390, 1395, 1393, 1389 y foto IMG_1363 (recorte 9x16).
+
+## 10 dic: fondos nuevos de la frase del día (rehechos porque repetían cortina, mar y taza)
+- 11 dic: IMG_1369 (reno y árbol con Coni)
+- 13 dic: IMG_1375 (barco iluminado en el lago)
+- 14 dic: IMG_1496 (balcón de montaña, albornoz)
+- 15 dic: IMG_1379 (luces del mercado)
