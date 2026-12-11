@@ -398,3 +398,8 @@ Conclusiones:
 - Uso: python3 fondos-frase/animar_gratis.py tarjeta.png salida.mp4 '{"zona":[x0,y0,x1,y1],"n":150-190,"seed":DÍA}' (zona = parte luminosa de la imagen, lejos de la cara si la hubiera) y luego ffmpeg para añadir el audio. Guardar la tarjeta como fondos-frase/animar/canva-AAAA-MM-DD.png.
 - Los días con animación de Flow ya hecha (animar/final/) se mantienen.
 - No volver a cambiar el estilo de nada aprobado sin preguntar antes a Coni.
+
+## NUEVA ORGANIZACIÓN (Coni, 11 dic)
+- Metricool EN PAUSA: los 22 reels antiguos de octubre están en borrador (ninguno sale solo). Coni los va publicando ella con su música, desde el email del 11 dic «Los reels antiguos de Metricool» (fechas propuestas sin chocar con los reels nuevos). Lista completa: scratchpad metricool_reels.json (uuids y enlaces en ese email). No volver a activar nada en Metricool sin que Coni lo pida. Metricool solo para TikTok y la pregunta de los martes.
+- Reels nuevos: Claude prepara, Coni aprueba; email el día antes y página «Mis reels de diciembre». Coni les pone música y los programa ella en Club Soberana.
+- Cuenta personal de Coni (Coni Soler) = trampolín hacia @club.soberana. Propuesta: publicar los reels como COLABORACIÓN entre las dos cuentas (un solo reel en los dos perfiles; evita el castigo por contenido repetido) y un reel propio y personal a la semana para su cuenta con CTA a @club.soberana. Pendiente de que Coni lo confirme.
