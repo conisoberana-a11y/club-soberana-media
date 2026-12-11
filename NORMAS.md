@@ -404,3 +404,8 @@ Conclusiones:
 - Reels nuevos: Claude prepara, Coni aprueba; email el día antes y página «Mis reels de diciembre». Coni les pone música y los programa ella en Club Soberana.
 - Cuenta personal de Coni (Coni Soler) = trampolín hacia @club.soberana. Propuesta: publicar los reels como COLABORACIÓN entre las dos cuentas (un solo reel en los dos perfiles; evita el castigo por contenido repetido) y un reel propio y personal a la semana para su cuenta con CTA a @club.soberana. Pendiente de que Coni lo confirme.
 - Página «Jornada de contenido» (11 dic): https://claude.ai/artifact/VBmn4PBgKXr5Kot3V45YUE (fuente: paginas/jornada-de-contenido.html). 15 tomas para grabar y 10 reels de enero (3, 4, 5, 7, 9, 10, 12, 14, 17 y 19 ene).
+
+## TONO POR FECHAS (Coni, 11 dic)
+- Hasta Reyes (6 ene incluido) seguimos en Navidad: los reels son de REFLEXIÓN sobre lo vivido este año y de PROPÓSITOS e intenciones para el año nuevo, para nosotras mismas.
+- Los reels de actitud y estilo («Si tienes 60…», «A los 61 dejé de…», polémicas, antes/después) van a partir del 7 de enero.
+- «Si tienes 60, deja de decir ya no tengo edad» → 7 ene. «A los 61 dejé de hacer 3 cosas» → movido del 3 al 10 ene.

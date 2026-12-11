@@ -290,4 +290,5 @@ Lote nuevo (sin Coni, ambiente del mercado): 1385, 1387 (caras en primer plano, 
 ## 11 dic: frases 13, 14 y 15 rehechas con fondos animados gratis (tarjetas de Canva). Vuelven a LIBRES los vídeos IMG_1375, IMG_1496 e IMG_1379 (no llegaron a publicarse). IMG_1369 (reno) sí salió el 11 dic.
 
 ## 11 dic: lote nuevo (LIBRES): vídeos IMG_1447, IMG_1433, IMG_1361, IMG_1358, IMG_1357, IMG_1354, IMG_1279, IMG_1139, IMG_1115, IMG_1114 y foto IMG_1046 (probador, terciopelo negro). IMG_1368 llegó repetido (ya estaba, usado el 16 dic).
-- 3 ene 2027 «A los 61 dejé de hacer 3 cosas… y gané paz» (aprobado 11 dic): vídeos IMG_1139, IMG_1358, IMG_1279, IMG_1447; foto IMG_1046.
+- 10 ene 2027 (movido del 3) «A los 61 dejé de hacer 3 cosas… y gané paz» (aprobado 11 dic): vídeos IMG_1139, IMG_1358, IMG_1279, IMG_1447; foto IMG_1046.
+- 7 ene 2027 «Si tienes 60, deja de decir ya no tengo edad para…» (aprobado 11 dic): vídeos IMG_1357, IMG_2054, IMG_1361; fotos IMG_8227, IMG_9431.
