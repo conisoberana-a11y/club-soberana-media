@@ -283,5 +283,5 @@ Lote nuevo (sin Coni, ambiente del mercado): 1385, 1387 (caras en primer plano, 
 
 ## 10 dic: reels emotivos de Navidad
 - Reel 1 «Lo que de verdad me importa» (aprobado 10 dic, viernes 18 dic 18:30): F1620, vídeo IMG_6054, IMG_4199, F1611, IMG_3153.
-- Reel 3 «Para quien echa de menos a alguien» (aprobado 11 dic con cambios: sin «receta», alguien que está lejos, sin «escríbele», en pasado; pasa al sábado 26 dic 18:30): F1628, IMG_7503, IMG_3995, IMG_2120, IMG_8740.
+- Reel 3 «Para quien echa de menos a alguien» (aprobado 11 dic con cambios: sin «receta», alguien que está lejos, sin «escríbele», en pasado; pasa al sábado 26 dic 18:30): F1628, IMG_7503, IMG_3995, IMG_4886, IMG_2335 (final pensativa junto al árbol, pedido por Coni; IMG_2120 e IMG_8740 vuelven a libres).
 - Reel 2 «Carta a la mujer que fui en otras Navidades» (APROBADO 11 dic, lunes 21 dic 18:30), versión con vídeos: IMG_0959, IMG_8351, IMG_8488, 35F4B160, IMG_1367. Las fotos de la versión anterior (IMG_3995, IMG_6006, IMG_2667, IMG_2120, IMG_4883) quedan libres.
