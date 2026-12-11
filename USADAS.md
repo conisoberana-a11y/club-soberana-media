@@ -288,3 +288,5 @@ Lote nuevo (sin Coni, ambiente del mercado): 1385, 1387 (caras en primer plano, 
 - Reel 4 «Lo que me regalo para 2027» (aprobado 11 dic, miércoles 23 dic 18:30): vídeos 9757AC8E, IMG_9503, IMG_5574; fotos IMG_1836, IMG_2120.
 
 ## 11 dic: frases 13, 14 y 15 rehechas con fondos animados gratis (tarjetas de Canva). Vuelven a LIBRES los vídeos IMG_1375, IMG_1496 e IMG_1379 (no llegaron a publicarse). IMG_1369 (reno) sí salió el 11 dic.
+
+## 11 dic: lote nuevo (LIBRES): vídeos IMG_1447, IMG_1433, IMG_1361, IMG_1358, IMG_1357, IMG_1354, IMG_1279, IMG_1139, IMG_1115, IMG_1114 y foto IMG_1046 (probador, terciopelo negro). IMG_1368 llegó repetido (ya estaba, usado el 16 dic).
