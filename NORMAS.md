@@ -391,3 +391,10 @@ Conclusiones:
 
 ## Página «Mis reels de diciembre» (11 dic)
 - https://claude.ai/artifact/8q1fEGqinh2SwogWfndei8 (fuente: paginas/mis-reels-diciembre.html). Al aprobar o programar un reel nuevo, añadirlo a la página y republicar.
+
+## FRASE DEL DÍA: FONDOS ANIMADOS GRATIS (Coni, 11 dic)
+- Coni NO quiere vídeos suyos como fondo de la frase (el 11 dic salió el del reno sin su aprobación: error). Quiere fondos animados nuevos, como antes, y SIN COSTE (nada de herramientas de pago: ElevenLabs/IA de vídeo cuesta unos 9 € por clip, descartado).
+- Método aprobado el 11 dic: exportar desde Canva la tarjeta vertical del día (columna J de Untitled, PNG 1080x1920; cada día es una imagen distinta, así no se repite) y animarla con fondos-frase/animar_gratis.py: motas de luz que flotan, luz que respira y zoom muy lento, 16 s, con la música de la web (musica/frase-16s.m4a). El texto es el de la propia tarjeta (no se superpone otro).
+- Uso: python3 fondos-frase/animar_gratis.py tarjeta.png salida.mp4 '{"zona":[x0,y0,x1,y1],"n":150-190,"seed":DÍA}' (zona = parte luminosa de la imagen, lejos de la cara si la hubiera) y luego ffmpeg para añadir el audio. Guardar la tarjeta como fondos-frase/animar/canva-AAAA-MM-DD.png.
+- Los días con animación de Flow ya hecha (animar/final/) se mantienen.
+- No volver a cambiar el estilo de nada aprobado sin preguntar antes a Coni.
