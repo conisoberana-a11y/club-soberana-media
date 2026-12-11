@@ -388,3 +388,6 @@ Conclusiones:
 - Con vídeo del banco: se pasa a 16 s (minterpolate), se limpia y se aviva el color, se oscurece suave la parte de arriba con un degradado (fondos-frase/degradado-arriba.png) y el texto va en crema. Comprobar que se lee y que no tapa la cara.
 - 11, 13, 14 y 15 dic rehechos así: reno con Coni (IMG_1369), barco iluminado en el lago (IMG_1375), balcón de montaña en albornoz (IMG_1496) y luces del mercado (IMG_1379).
 - PENDIENTE: 31 dic (mar) y 1 ene (taza) repiten fondo. Rehacer antes del 29 dic con fondos nuevos de calidad (lo ideal, una animación de Flow nueva para cada uno).
+
+## Página «Mis reels de diciembre» (11 dic)
+- https://claude.ai/artifact/8q1fEGqinh2SwogWfndei8 (fuente: paginas/mis-reels-diciembre.html). Al aprobar o programar un reel nuevo, añadirlo a la página y republicar.
