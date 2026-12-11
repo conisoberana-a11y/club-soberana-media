@@ -1,0 +1,149 @@
+<title>Jornada de contenido</title>
+<meta name="claude:search" content="Plan de una jornada de grabación para reels de Instagram: lista de tomas para grabar con el móvil, con casillas para marcar, los diez reels que saldrán de ellas con gancho, escenas, pregunta y fecha, y textos para crear fondos animados. Parece una hoja de rodaje elegante.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, warm and elegant
+   IDEA a film call sheet: what to shoot today, then what each take becomes
+   PICTURE the shot list itself, numbered takes with checkboxes, grouped by look
+   COLOUR ivory ground, warm ink, Club Soberana gold, deep burgundy accent
+   TYPE Lora (the reels' lettering) + Source Sans 3
+   LAYOUT laptop: shot list left, progress and tips right; phone: one column */
+:root{color-scheme:light dark;--bg:light-dark(#fbf7f0,#17120f);--card:light-dark(#ffffff,#221a16);--ink:light-dark(#2b211b,#f3ece2);--soft:light-dark(#6f6157,#bfb2a5);--gold:light-dark(#a87a3c,#e0b675);--wine:light-dark(#7a2632,#e58c97);--line:light-dark(#eadfce,#3a2e27);--tint:light-dark(#f4ebdd,#2a201b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;margin:0;overflow-x:clip}
+.wrap{max-width:1080px;margin:0 auto;padding-block:clamp(24px,4vw,56px) 72px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+h1{font:600 clamp(34px,5vw,50px)/1.05 Lora,Georgia,serif;letter-spacing:-.02em;margin:0 0 10px}
+h1 span{color:var(--gold)}
+h2{font:600 28px/1.15 Lora,Georgia,serif;margin:0 0 6px;text-wrap:balance}
+h3{font:600 21px/1.2 Lora,Georgia,serif;margin:0}
+.intro{color:var(--soft);max-width:40em;margin:0}
+section{padding-block:36px;border-top:1px solid var(--line)}
+header{padding-bottom:28px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:32px;align-items:start}
+.aside{position:sticky;top:calc(env(safe-area-inset-top,0px) + 16px);background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.num{font:600 54px/1 Lora,Georgia,serif;color:var(--gold);font-variant-numeric:lining-nums}
+.bar{height:8px;border-radius:9px;background:var(--tint);overflow:hidden;margin:10px 0 16px}
+.bar i{display:block;height:100%;width:0;background:var(--gold);transition:width .3s}
+.aside ul{margin:0;padding-left:18px;color:var(--soft);font-size:15.5px}
+.look{margin-top:26px}
+.look h3 small{font:400 16px "Source Sans 3",sans-serif;color:var(--soft);margin-left:6px}
+.toma{display:grid;grid-template-columns:28px 46px minmax(0,1fr);gap:12px;align-items:start;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.toma input{width:22px;height:22px;margin-top:3px;accent-color:var(--gold)}
+.toma b{font:600 22px/1.1 Lora,Georgia,serif;color:var(--wine);font-variant-numeric:lining-nums}
+.toma p{margin:0}
+.toma em{font-style:normal;color:var(--soft);font-size:15px;white-space:nowrap}
+.toma.ok p{text-decoration:line-through;color:var(--soft)}
+.reels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
+.reel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:15px;color:var(--soft)}
+.tag{font-weight:600;color:var(--wine)}
+.reel ol{margin:4px 0;padding-left:20px}
+.reel .q{color:var(--ink);font-weight:600}
+.flow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
+.prompt{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.prompt p{margin:0;font-size:16px}
+.btn{font:600 15px "Source Sans 3",sans-serif;min-height:40px;padding:0 16px;border-radius:999px;border:1.5px solid var(--wine);background:transparent;color:var(--wine);cursor:pointer;align-self:flex-start}
+.btn.ok{background:var(--gold);border-color:var(--gold);color:var(--bg)}
+.ritmo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.ritmo div{background:var(--tint);border-radius:14px;padding:16px}
+.ritmo p{margin:4px 0 0;color:var(--soft);font-size:16px}
+@media(max-width:820px){.top{grid-template-columns:minmax(0,1fr)}.aside{position:static;order:-1}.reels,.flow{grid-template-columns:minmax(0,1fr)}.ritmo{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="wrap">
+<header><h1>Jornada de <span>contenido</span></h1>
+<p class="intro">Hoy grabas 15 tomas cortas con el móvil, en unos 60 minutos. Con ellas preparo 10 reels nuevos para enero, pensados para hacerse virales entre mujeres de 50 y 60 y llevarlas al Club Soberana.</p></header>
+
+<section class="top" id="tomas">
+<div>
+<h2>Lo que hay que grabar hoy</h2>
+<p class="intro">Marca cada toma cuando la tengas. Graba dos veces cada una y en vertical. No pongas filtros: la luz y el retoque los pongo yo.</p>
+<div id="lista"></div>
+</div>
+<aside class="aside">
+<div class="num"><span id="hechas">0</span><span style="font-size:24px;color:var(--soft)"> / 15</span></div>
+<div style="color:var(--soft);font-size:15px">tomas grabadas</div>
+<div class="bar"><i id="barra"></i></div>
+<ul>
+<li>Luz de ventana o de día. Mejor de lado que de espaldas a la luz.</li>
+<li>El móvil a la altura del pecho, un poco por debajo de la cara.</li>
+<li>Deja aire arriba de la cabeza y debajo para el texto.</li>
+<li>Cada toma de 4 a 8 segundos. Empieza ya en movimiento.</li>
+<li>Nada de copas en las tomas, mejor una taza.</li>
+<li>Cuando termines, mándamelas aquí todas juntas.</li>
+</ul>
+</aside>
+</section>
+
+<section id="reels">
+<h2>Los 10 reels que saldrán de esas tomas</h2>
+<p class="intro">Todos empiezan contigo en movimiento en el primer segundo y terminan con una pregunta para que comenten. Las fechas no chocan con nada de lo que ya está programado.</p>
+<div class="reels" id="reelsbox"></div>
+</section>
+
+<section id="flow">
+<h2>Si te sobra tiempo: fondos con Flow</h2>
+<p class="intro">Es opcional, porque las frases ya se animan solas y gratis. Estos fondos irían a las historias de la pregunta de los martes y a días especiales. Copia cada texto, pégalo en Flow, genera 8 segundos en vertical y guárdalo en la carpeta «Fondos frase del día / Animados» de Drive.</p>
+<div class="flow" id="flowbox"></div>
+</section>
+
+<section id="ritmo">
+<h2>Cómo nos organizamos a partir de ahora</h2>
+<div class="ritmo">
+<div><h3>Cada mañana</h3><p>Make publica sola la frase del día a las 8:00, con su fondo animado gratis. No tienes que hacer nada.</p></div>
+<div><h3>Cada domingo</h3><p>Te mando en un solo email los reels de la semana siguiente para que los apruebes, y los añado a tu página de reels.</p></div>
+<div><h3>El día antes</h3><p>Te llega el recordatorio con el vídeo y el texto. Le pones tu música y lo programas como colaboración entre Club Soberana y Coni Soler.</p></div>
+</div>
+</section>
+</div>
+<script>{
+const T=[
+["Fuera, de día, con abrigo",[
+["Caminas hacia la cámara y sonríes al final.","5 s"],
+["Estás de lado y te giras para mirar a cámara.","3 s"],
+["Te alejas de espaldas y miras atrás por encima del hombro.","5 s"],
+["Sentada en un banco, miras el horizonte, pensativa.","6 s"]]],
+["En casa, jersey o blusa crema",[
+["Abres las cortinas por la mañana.","5 s"],
+["Junto a la ventana, con una taza caliente entre las manos, miras fuera.","6 s"],
+["Junto al árbol, colocas un adorno despacio.","5 s"],
+["Sentada con una manta y un libro, levantas la vista y sonríes.","6 s"],
+["Frente al espejo, te pintas los labios.","4 s"],
+["Hablas a cámara: «¿Sabes por qué creé el Club Soberana?» y lo cuentas con tus palabras.","15 s"]]],
+["Elegante, de negro",[
+["Bajas una escalera con paso seguro.","5 s"],
+["Te pones los pendientes o te ajustas el abrigo antes de salir.","4 s"],
+["Miras a cámara, seria, y al final sonríes.","4 s"],
+["Hablas a cámara: «A los 61 te digo algo que me habría gustado oír a los 50…».","10 s"],
+["Te ríes de verdad, con alguien que te hable detrás de la cámara.","4 s"]]]];
+const R=[
+["Domingo 3 ene · 18:30","Colaboración","A los 61 dejé de hacer 3 cosas… y gané paz.",["Dejé de dar explicaciones (toma 1)","Dejé de guardar lo bonito para «una ocasión» (toma 5)","Dejé de compararme (toma 8)","Cierre con tu mirada y sonrisa (toma 13)"],"¿Cuál dejarías tú primero?"],
+["Lunes 4 ene · 18:30","Coni Soler","¿Sabes por qué creé el Club Soberana?",["Tú hablando a cámara (toma 10)","Tomas de apoyo: 6 y 7"],"«Te espero en @club.soberana». Pregunta: ¿qué te gustaría encontrar allí?"],
+["Martes 5 ene · 18:30","Colaboración","Si tienes 60, deja de decir «ya no tengo edad para…».",["Te giras a cámara (toma 2)","Pintalabios (toma 9)","Bajas la escalera (toma 11)","Risa de verdad (toma 15)"],"¿Para qué te dijeron que ya no tenías edad?"],
+["Jueves 7 ene · 11:00","Colaboración","Mi mañana a los 61, en 5 gestos.",["Abro las cortinas (toma 5)","Una taza sin prisa (toma 6)","Labios de color (toma 9)","Pendientes (toma 12)","Y salgo a la calle (toma 1)"],"¿Cuál es tu primer gesto del día? Guárdalo para mañana."],
+["Sábado 9 ene · 18:30","Coni Soler","A los 61 te digo algo que me habría gustado oír a los 50.",["Tú hablando a cámara (toma 14)","Apoyo: banco pensativa (toma 4)"],"¿Qué le dirías tú a la mujer que eras a los 50?"],
+["Domingo 10 ene · 18:30","Colaboración","Melena larga a los 60: ¿sí o no? Te digo lo que pienso.",["Te giras y se mueve el pelo (toma 2)","Te alejas y miras atrás (toma 3)","Risa (toma 15)"],"¿Tú te la cortaste o la mantienes? Dímelo sincera."],
+["Martes 12 ene · 18:30","Colaboración","4 cosas que hacen las mujeres de 60 que se ven radiantes.",["Caminan cada día (toma 3)","Se regalan pausas (toma 4)","Se ríen a menudo (toma 15)","Se cuidan sin culpa (toma 8)"],"¿Cuál haces tú? Mándaselo a tu amiga más radiante."],
+["Jueves 14 ene · 18:30","Colaboración","A los 40 vs. a los 61.",["A los 40 corría, a los 61 camino (toma 11)","A los 40 me exigía, a los 61 me cuido (toma 6)","A los 40 decía sí a todo, a los 61 elijo (toma 13)"],"¿Qué ha cambiado más en ti?"],
+["Domingo 17 ene · 18:30","Colaboración","Lo que me prometí al cumplir 60… y estoy cumpliendo.",["Me arreglo para mí (toma 12)","Salgo a caminar cada día (toma 1)","Disfruto lo pequeño (toma 7)"],"¿Qué te prometiste tú este año?"],
+["Martes 19 ene · 18:30","Club Soberana","Si tienes 55, 60 o 65 y estás leyendo esto… hay un sitio para ti.",["Te giras a cámara (toma 2)","Un trocito de tu explicación (toma 10)","Caminas hacia la cámara (toma 1)"],"«Te espero en el enlace de mi perfil». Pregunta: ¿qué edad tienes tú? 👇"]];
+const F=[
+"Taza de té humeante junto a una ventana con nieve fuera. El vapor sube despacio. Luz cálida de mañana, tonos crema y dorado. Plano fijo vertical 9:16, sin personas, sin texto.",
+"Cortina de lino blanca que se mueve suave con la brisa delante de una ventana con luz de invierno. Tonos crema. Plano fijo vertical 9:16, sin personas, sin texto.",
+"Vela encendida sobre una mesa de madera, la llama se mueve despacio, luces navideñas desenfocadas al fondo. Tonos dorados. Plano fijo vertical 9:16, sin personas, sin texto.",
+"Orilla del mar al amanecer, olas suaves que llegan a la arena, cielo rosa y dorado. Plano fijo vertical 9:16, sin personas, sin texto.",
+"Ramas de un árbol con escarcha que se mecen con el viento, sol de invierno entre ellas. Tonos fríos y dorados. Plano fijo vertical 9:16, sin personas, sin texto.",
+"Copos de nieve cayendo despacio sobre un jardín al atardecer, farolillos cálidos encendidos. Plano fijo vertical 9:16, sin personas, sin texto."];
+const K='jornada-tomas';let st={};try{st=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let n=0;
+document.getElementById('lista').innerHTML=T.map(([look,ts])=>`<div class="look"><h3>${esc(look)}</h3>${ts.map(([d,s])=>{n++;return `<label class="toma" id="t${n}"><input type="checkbox" id="c${n}" data-n="${n}"><b>${n}</b><p>${esc(d)} <em>${esc(s)}</em></p></label>`}).join('')}</div>`).join('');
+const upd=()=>{const c=document.querySelectorAll('.toma input:checked').length;document.getElementById('hechas').textContent=c;document.getElementById('barra').style.width=(c/15*100)+'%'};
+document.querySelectorAll('.toma input').forEach(cb=>{const k=cb.dataset.n;cb.checked=!!st[k];cb.closest('.toma').classList.toggle('ok',cb.checked);cb.addEventListener('change',()=>{st[k]=cb.checked;save();cb.closest('.toma').classList.toggle('ok',cb.checked);upd()})});upd();
+document.getElementById('reelsbox').innerHTML=R.map(([f,cta,g,esc_,q])=>`<article class="reel"><div class="meta"><span>${esc(f)}</span><span class="tag">${esc(cta)}</span></div><h3>${esc(g)}</h3><ol>${esc_.map(x=>`<li>${esc(x)}</li>`).join('')}</ol><p class="q" style="margin:0">${esc(q)}</p></article>`).join('');
+document.getElementById('flowbox').innerHTML=F.map((p,i)=>`<div class="prompt"><p id="p${i}">${esc(p)}</p><button class="btn" type="button" data-i="${i}">Copiar texto</button></div>`).join('');
+document.querySelectorAll('.prompt .btn').forEach(b=>b.addEventListener('click',()=>{const t=document.getElementById('p'+b.dataset.i).textContent;const ok=()=>{b.textContent='¡Copiado!';b.classList.add('ok');setTimeout(()=>{b.textContent='Copiar texto';b.classList.remove('ok')},2000)};const sel=()=>{const r=document.createRange();r.selectNodeContents(document.getElementById('p'+b.dataset.i));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Seleccionado: pulsa Copiar'};try{navigator.clipboard.writeText(t).then(ok,sel)}catch(e){sel()}}));
+}</script>
