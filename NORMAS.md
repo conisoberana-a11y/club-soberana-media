@@ -409,3 +409,8 @@ Conclusiones:
 - Hasta Reyes (6 ene incluido) seguimos en Navidad: los reels son de REFLEXIÓN sobre lo vivido este año y de PROPÓSITOS e intenciones para el año nuevo, para nosotras mismas.
 - Los reels de actitud y estilo («Si tienes 60…», «A los 61 dejé de…», polémicas, antes/después) van a partir del 7 de enero.
 - «Si tienes 60, deja de decir ya no tengo edad» → 7 ene. «A los 61 dejé de hacer 3 cosas» → movido del 3 al 10 ene.
+
+## PREGUNTA DE LOS MARTES EN FACEBOOK (Coni, 16 dic 2026)
+- La pregunta del martes 15 dic salió dos veces en historias de Instagram (20:03 y más tarde) y ninguna en Facebook. En Metricool solo había una publicación programada, solo Instagram.
+- Desde el 22 dic, cada pregunta del martes es UNA sola publicación de Metricool a las 20:00 con Instagram y Facebook (historia en las dos). Cambiadas: 22 y 29 dic, 5, 12, 19 y 26 ene.
+- Si vuelve a duplicarse en Instagram, revisar en el Centro de cuentas de Meta que no esté activado «compartir historias de Facebook en Instagram» (ese reparto automático duplica la historia).
