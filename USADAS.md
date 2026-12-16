@@ -292,3 +292,4 @@ Lote nuevo (sin Coni, ambiente del mercado): 1385, 1387 (caras en primer plano, 
 ## 11 dic: lote nuevo (LIBRES): vídeos IMG_1447, IMG_1433, IMG_1361, IMG_1358, IMG_1357, IMG_1354, IMG_1279, IMG_1139, IMG_1115, IMG_1114 y foto IMG_1046 (probador, terciopelo negro). IMG_1368 llegó repetido (ya estaba, usado el 16 dic).
 - 10 ene 2027 (movido del 3) «A los 61 dejé de hacer 3 cosas… y gané paz» (aprobado 11 dic): vídeos IMG_1139, IMG_1358, IMG_1279, IMG_1447; foto IMG_1046.
 - 7 ene 2027 «Si tienes 60, deja de decir ya no tengo edad para…» (aprobado 11 dic): vídeos IMG_1357, IMG_2054, IMG_1361; fotos IMG_8227, IMG_9431.
+- 16 dic: reel_lo_que_dejo «Esto es lo que dejo en este año» APROBADO por Coni para el lunes 28 dic 18:30 (fila 42 de Programacion, sustituye a «Más libre»). USADOS: vídeos IMG_4460, IMG_0783; fotos IMG_4664, IMG_2754, IMG_9863.
