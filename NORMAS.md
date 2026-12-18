@@ -422,13 +422,10 @@ Conclusiones:
 - Si vuelve a duplicarse en Instagram, revisar en el Centro de cuentas de Meta que no esté activado «compartir historias de Facebook en Instagram» (ese reparto automático duplica la historia).
 
 ## ESTRATEGIA DE PUBLICACIÓN POR REDES (Coni, 18 dic 2026, versión final)
-- Flujo: Claude le manda a Coni el reel aprobado SIN música → Coni lo devuelve CON su música → Claude lo publica en TODAS las redes con ese vídeo. Nunca sin la música de Coni.
-- Nunca el mismo día en todas las redes ni con el mismo texto: cada red lleva su día, su hora y un texto adaptado (no una calcomanía).
-- Calendario de cada reel (día 1 = Instagram Club Soberana):
-  - Día 1, hora de la fila (11:00 o 18:30): Instagram Club Soberana, vídeo completo con logo. Claude lo programa en Metricool (reel normal, en el feed).
-  - Día 2, 11:00: Facebook Club Soberana, como reel propio, con texto adaptado. Metricool.
-  - Día 2, 19:30: TikTok (conisoler369), con logo, texto corto. Metricool.
-  - Día 3, 12:00: YouTube Short, con logo, descripción más larga con presentación de Coni. Metricool.
-  - Día 4, 11:00: Instagram Coni Soler, SIN logo (Claude recorta el cierre). Día 5, 11:00: Facebook de Coni Soler, sin logo. Mientras Coni Soler no esté conectada a Metricool, los publica Coni con el vídeo que Claude le prepara.
-- Metricool: contar las publicaciones del mes antes de programar (límite de unas 20; cada reel ocupa 4 en Club Soberana).
-- Aplicado: «Si tienes 60» (IG 19 dic 11:00, FB 20 dic 11:00, TikTok 20 dic 19:30, YouTube 21 dic 12:00, Coni Soler IG 22 dic y FB 23 dic 11:00) y «Mi única intención» (IG 1 ene 18:30, FB 2 ene 11:00, TikTok 2 ene 19:30, YouTube 3 ene 12:00, Coni Soler IG 4 ene y FB 5 ene 11:00).
+- Flujo: Claude le manda a Coni el reel aprobado SIN música → Coni lo devuelve CON su música → Claude lo publica con ese vídeo. Nunca sin la música de Coni.
+- METRICOOL SOLO PARA TIKTOK (y la pregunta de los martes): plan gratuito de 20 publicaciones al mes. NUNCA Instagram ni Facebook en Metricool.
+- Instagram + Facebook de Club Soberana: los publica MAKE desde la hoja Programacion (Estado «Pendiente», columna F = vídeo con la música de Coni). Make sube el reel a la vez al Instagram y a su Facebook, a las 11:00 o 18:30 del día de la fila.
+- TikTok (conisoler369): al día siguiente a las 19:30, con texto corto distinto. Metricool.
+- YouTube Short: pendiente de decidir con Coni cómo (Metricool gasta cupo). Programados de momento: «Si tienes 60» 21 dic y «Mi única intención» 3 ene.
+- Instagram Coni Soler (sin logo) y su Facebook: 3 días después a las 11:00. No está conectada; la publica Coni con la versión sin logo que prepara Claude.
+- Aplicado: «Si tienes 60» (Make IG+FB 19 dic 11:00, TikTok 20 dic 19:30, YouTube 21 dic 12:00) y «Mi única intención» (Make IG+FB 1 ene 18:30, TikTok 2 ene 19:30, YouTube 3 ene 12:00). Los IG/FB que se programaron por error en Metricool quedaron en borrador.
