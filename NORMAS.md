@@ -420,3 +420,15 @@ Conclusiones:
 - La pregunta del martes 15 dic salió dos veces en historias de Instagram (20:03 y más tarde) y ninguna en Facebook. En Metricool solo había una publicación programada, solo Instagram.
 - Desde el 22 dic, cada pregunta del martes es UNA sola publicación de Metricool a las 20:00 con Instagram y Facebook (historia en las dos). Cambiadas: 22 y 29 dic, 5, 12, 19 y 26 ene.
 - Si vuelve a duplicarse en Instagram, revisar en el Centro de cuentas de Meta que no esté activado «compartir historias de Facebook en Instagram» (ese reparto automático duplica la historia).
+
+## ESTRATEGIA DE PUBLICACIÓN POR REDES (Coni, 18 dic 2026)
+- Cada reel sale en todas las redes, pero NUNCA el mismo día en todas: así no parece una copia.
+- Siempre con la música de Coni: Claude le manda el reel sin música, ella lo devuelve con su música, y es ESE vídeo el que va a todas las redes.
+- Calendario de cada reel (día 1 = el día de Instagram Club Soberana):
+  - Día 1, a la hora de la fila (11:00 o 18:30): Instagram Club Soberana, con logo. Lo publica Coni. Ya no se comparte en Facebook ese día.
+  - Día 2, 11:00: Facebook Club Soberana, subido como reel propio (la mañana es cuando más miran las mujeres de 60+). Lo publica Coni.
+  - Día 2, 19:30: TikTok (conisoler369), con logo. Lo programa Claude en Metricool.
+  - Día 3, 12:00: YouTube Short, con logo. Lo programa Claude en Metricool.
+  - Día 4, 11:00: Instagram Coni Soler, SIN logo (Claude recorta el cierre del logo del vídeo con música). Lo publica Coni.
+- Metricool cuenta cada publicación: contar las del mes antes de programar (límite de unas 20).
+- Aplicado: «Si tienes 60» (IG 19 dic 11:00, FB 20 dic 11:00, TikTok 20 dic 19:30, YouTube 21 dic 12:00, Coni Soler 22 dic 11:00) y «Mi única intención» (IG 1 ene 18:30, FB 2 ene 11:00, TikTok 2 ene 19:30, YouTube 3 ene 12:00, Coni Soler 4 ene 11:00).
