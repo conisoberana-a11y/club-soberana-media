@@ -431,3 +431,8 @@ Conclusiones:
 - Aplicado: «Si tienes 60» (Make IG+FB 19 dic 11:00, TikTok 20 dic 19:30, YouTube 21 dic 12:00) y «Mi única intención» (Make IG+FB 1 ene 18:30, TikTok 2 ene 19:30, YouTube 3 ene 12:00). Los IG/FB que se programaron por error en Metricool quedaron en borrador.
 - (18 dic) El Facebook de Coni Soler es su PERFIL PERSONAL: ninguna herramienta (Make, Metricool) puede publicar ahí. Opciones: Coni lo comparte a mano, o activa en Instagram el compartir automático de @conisoler a su perfil de Facebook (sale el mismo día que @conisoler, que ya es distinto de Club Soberana). Para que Claude publique en @conisoler por Make, @conisoler tiene que ser profesional y estar unida a una PÁGINA de Facebook (por ejemplo, una página «Coni Soler»), y después hay que volver a autorizar la conexión de Facebook en Make.
 - (18 dic, decisión de Coni) No se crea página puente. Coni publica ella misma en @conisoler (versión sin logo, 3 días después de Club Soberana, 11:00) y tiene activado que Instagram lo comparta solo en su Facebook personal. Claude le manda la versión sin logo y el texto el día antes.
+
+## HISTORIAS DE LA FRASE DEL DÍA (Coni, 18 dic 2026)
+- La frase del día sale todos los días a las 08:00 como reel en Instagram y Facebook de Club Soberana (Make).
+- Además sale en HISTORIA (Instagram + Facebook de Club Soberana) TRES días por semana a las 08:05, por Metricool (un post con las dos historias, sin texto, con el vídeo de la columna L). Plan gratis de Metricool: contar el mes antes de programar.
+- Programadas: 21, 23, 26 y 30 dic. Las antiguas historias de imagen de Metricool siguen en borrador.
