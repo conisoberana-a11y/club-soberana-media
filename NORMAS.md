@@ -426,6 +426,6 @@ Conclusiones:
 - METRICOOL SOLO PARA TIKTOK (y la pregunta de los martes): plan gratuito de 20 publicaciones al mes. NUNCA Instagram ni Facebook en Metricool.
 - Instagram + Facebook de Club Soberana: los publica MAKE desde la hoja Programacion (Estado «Pendiente», columna F = vídeo con la música de Coni). Make sube el reel a la vez al Instagram y a su Facebook, a las 11:00 o 18:30 del día de la fila.
 - TikTok (conisoler369): al día siguiente a las 19:30, con texto corto distinto. Metricool.
-- YouTube Short: pendiente de decidir con Coni cómo (Metricool gasta cupo). Programados de momento: «Si tienes 60» 21 dic y «Mi única intención» 3 ene.
+- YouTube Short: lo publica MAKE (ruta «YouTube» del escenario 7232062, a las 11:00) desde la pestaña «YouTube» de la hoja (Fecha, Hora, Título, Descripción, Vídeo con música, Estado «Pendiente»). Día 3 de cada reel. Plan gratuito de Make: máximo 2 escenarios activos, por eso va dentro del escenario principal. Cargados: «Si tienes 60» 21 dic y «Mi única intención» 3 ene.
 - Instagram Coni Soler (sin logo) y su Facebook: 3 días después a las 11:00. No está conectada; la publica Coni con la versión sin logo que prepara Claude.
 - Aplicado: «Si tienes 60» (Make IG+FB 19 dic 11:00, TikTok 20 dic 19:30, YouTube 21 dic 12:00) y «Mi única intención» (Make IG+FB 1 ene 18:30, TikTok 2 ene 19:30, YouTube 3 ene 12:00). Los IG/FB que se programaron por error en Metricool quedaron en borrador.
