@@ -296,3 +296,5 @@ Lote nuevo (sin Coni, ambiente del mercado): 1385, 1387 (caras en primer plano, 
 - 17 dic: foto nueva IMG_3208 (centro comercial, trineo con reno y árbol de Navidad, Coni saludando al fondo). LIBRE. Horizontal, Coni pequeña en el plano.
 - 17 dic: foto nueva DSC04044 (salón con árbol de Navidad, sillón con manta, vestido verde oscuro, botas blancas, mano en la barbilla). LIBRE. Vertical, muy buena para Navidad y fin de año.
 - 17 dic: fotos nuevas DSC04050 (misma sesión del árbol que DSC04044, mirada seria a cámara; no usar las dos en el mismo reel) y DSC04055 (junto al árbol, mirando hacia abajo, pensativa, piernas cruzadas y botas blancas). LIBRES.
+- 18 dic: reel_unica_intencion «Mi única intención para 2027» APROBADO para el viernes 1 ene 18:30 (fila 56). USADOS: DSC04044 (recorte cerca), IMG_8228, DSC04055, IMG_6078, DSC04050.
+- 18 dic: «Si tienes 60» (19 dic 11:00) confirmado por Coni: IG Club Soberana con su música y logo, IG Coni Soler sin logo (coni-soler/), TikTok y YouTube Short por Metricool con logo. Marcados usados en el registro: IMG_5670, IMG_4464, IMG_8244, IMG_4348, IMG_9611.
