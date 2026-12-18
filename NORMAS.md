@@ -1,5 +1,11 @@
 # Normas de Coni para Club Soberana
 
+# ⚠️ REGLA IMPORTANTE (Coni, 18 dic 2026): NUNCA SE PUBLICA UN REEL SIN MÚSICA
+- Claude nunca publica ni programa (en Metricool, Make o donde sea) un reel sin música, en ninguna red: Instagram, Facebook, TikTok ni YouTube.
+- El orden es siempre: 1) Claude le manda el reel a Coni, 2) le avisa de que tiene que ponerle música, 3) Coni lo devuelve con su música, 4) solo entonces se publica o se programa ESE vídeo con música.
+- Excepción: las frases del día (Make), que ya llevan la música aprobada (fondos-frase/musica/frase-16s.m4a).
+
+
 Normas fijas. Valen para todas las publicaciones, en todas las redes y en todas las sesiones.
 
 1. **REGLA FIJA: NUNCA repetir imágenes.** Ninguna foto ni vídeo de Coni se usa dos veces. Tampoco vale en espejo, recortada ni en una escena casi igual (misma pose, mismo sitio y misma ropa).
