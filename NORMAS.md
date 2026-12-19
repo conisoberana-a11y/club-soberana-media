@@ -436,3 +436,7 @@ Conclusiones:
 - La frase del día sale todos los días a las 08:00 como reel en Instagram y Facebook de Club Soberana (Make).
 - Además sale en HISTORIA (Instagram + Facebook de Club Soberana) TRES días por semana a las 08:05, por Metricool (un post con las dos historias, sin texto, con el vídeo de la columna L). Plan gratis de Metricool: contar el mes antes de programar.
 - Programadas: 21, 23, 26 y 30 dic. Las antiguas historias de imagen de Metricool siguen en borrador.
+
+## OTRAS HERRAMIENTAS QUE PUBLICAN (19 dic 2026)
+- Coni cree que «Muse» está subiendo y programando Shorts en el YouTube de Club Soberana (con marca «conisoler» o «club.soberana»), y Meta también publica algunos reels. Claude no los controla.
+- En la revisión de cada lunes: mirar lo que han publicado Muse y Meta, avisar a Coni si algo no cumple las normas (p. ej. «sin pedir permiso», 1,2 mil visualizaciones en YouTube) y comprobar que no se dupliquen con los reels de Claude.
