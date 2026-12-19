@@ -303,3 +303,7 @@ Lote nuevo (sin Coni, ambiente del mercado): 1385, 1387 (caras en primer plano, 
 - 19 dic: reel_carta_2027 «Carta a la mujer que seré en 2027» APROBADO por Coni para el domingo 3 ene 18:30. USADAS: F0409, IMG_8517, IMG_8398, IMG_2776, IMG_9644. IMG_8740 queda libre (misma sesión que 2776: no juntarlas). Falta su versión con música.
 - 19 dic: reel_regalo_reyes «El regalo que me hago este año» APROBADO para Reyes, miércoles 6 ene 18:30. USADAS: IMG_3208 (recorte), IMG_1939, IMG_8644, IMG_1934, IMG_8724. Libre de esa sesión: IMG_1933. Falta su música.
 - 19 dic: Coni subió a @conisoler «Lo que de verdad me importa» (sin logo), adelantado del 21 al 19 dic. Próximo en @conisoler: «Si tienes 60» sin logo, martes 22 dic 11:00.
+
+## 19 dic: «Carta a la mujer que fui» versión EMOTIVA (reels-sin-musica/carta_navidad_emotiva.json, reel_carta_navidad_emotiva.mp4)
+Mismos vídeos que la versión del 11 dic (IMG_0959, IMG_8351, IMG_8488, 35F4B160, IMG_1367), frases nuevas:
+«Querida mujer que fui: hoy te escribo con ternura.» / «Tú, que lo dabas todo para que no faltara nada, ¿quién cuidaba de ti?» / «Ojalá alguien te hubiera dicho «tú también importas».» / «Gracias por no rendirte: todo lo que soy hoy empezó en ti.» / «¿Qué le dirías tú a la mujer que fuiste?» (Mándaselo a la amiga que estuvo contigo). Pendiente de aprobación y música.
