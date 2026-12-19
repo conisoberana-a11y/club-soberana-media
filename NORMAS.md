@@ -440,3 +440,4 @@ Conclusiones:
 ## OTRAS HERRAMIENTAS QUE PUBLICAN (19 dic 2026)
 - Coni cree que «Muse» está subiendo y programando Shorts en el YouTube de Club Soberana (con marca «conisoler» o «club.soberana»), y Meta también publica algunos reels. Claude no los controla.
 - En la revisión de cada lunes: mirar lo que han publicado Muse y Meta, avisar a Coni si algo no cumple las normas (p. ej. «sin pedir permiso», 1,2 mil visualizaciones en YouTube) y comprobar que no se dupliquen con los reels de Claude.
+- (19 dic, decisión de Coni) YouTube lo lleva SOLO Claude con Make (pestaña «YouTube» de la hoja, 11:00, dos días después de Club Soberana). Coni para Muse en YouTube.
