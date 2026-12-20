@@ -449,5 +449,5 @@ Conclusiones:
 ## ETIQUETA «HECHO CON IA» (Coni, 20 dic 2026)
 - Todo lo que lleve imágenes o vídeos hechos con IA (tarjetas de la frase del día, fondos de Flow) se publica con la etiqueta de IA.
 - Metricool: en las historias, instagramData.isAiGenerated = true (Facebook no tiene esa opción). Si algún día va un vídeo de IA a TikTok: tiktokData.isAigc = true; a YouTube: youtubeData.isAiGeneratedContent = true. Hecho el 20 dic en las historias del 21, 23, 26 y 30 dic.
-- Make: los módulos de Instagram y Facebook NO tienen el interruptor de IA. Pendiente de decisión de Coni: añadir una línea en el copy.
+- Make: los módulos de Instagram y Facebook NO tienen el interruptor de IA. Coni (20 dic): NO añadir ninguna línea de «hecho con IA» en el copy. Las frases de Make salen sin etiqueta.
 - Los reels con fotos y vídeos reales de Coni NO son IA y no llevan la etiqueta.
