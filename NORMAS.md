@@ -459,3 +459,4 @@ Conclusiones:
 - Descripciones dadas el 20 dic: 24 reloj de arena, 25 plumeros de pampa con brisa, 27 sillón junto a la chimenea, 28 cartas antiguas y rosas secas, 29 vela y toallas con vapor de baño, 31 copa de cava con nieve, 1 ene escarcha que se derrite.
 - 24 ene: la tarjeta decía «Sola llego rápido. Acompañada llego más lejos.» Coni aprobó (20 dic) cambiarla por «Por mi cuenta llego rápido. Acompañada llego más lejos.» (el texto lo pone montar.py sobre el vídeo de Flow; revisar también el copy de la columna F).
 - Descripciones de Flow dadas el 20 dic para enero: tanda 1 (3, 4, 5, 7, 8, 10, 11, 12, 14, 15) y tanda 2 (17, 18, 19, 21, 22, 24, 25, 26, 28, 29, 31). Los días 2, 6, 9, 13, 16, 20, 23, 27 y 30 ya tenían Flow.
+- Documento en Drive con las 28 descripciones (carpeta «Fondos frase del día»): https://docs.google.com/document/d/1KeKZ4DfmP3D6YNEfUvi3gXqCyfqBCLgfQNcLZ7IhABw/edit (copia en fondos-frase/flow/).
