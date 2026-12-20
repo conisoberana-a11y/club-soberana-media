@@ -1,6 +1,6 @@
 """Monta la frase del día sobre las animaciones de Flow (animar/lentos/AAAA-MM-DD.mp4, ya a 16 s).
 Uso: python3 animar/montar.py 2026-12-05 [2026-12-09 ...]  (desde fondos-frase/)
-Texto: animar/textos.json. Posición (x,y): animar/posiciones.json (por defecto 90,300). Sonido: pajaritos de lentos/05_lavanda.m4a.
+Texto: animar/textos.json. Posición (x,y): animar/posiciones.json (por defecto 90,300). Sonido: música de la web de Coni (musica/frase-16s.m4a). Nunca pajaritos (regla del 1 dic).
 Salida: animar/final/frase-AAAA-MM-DD.mp4"""
 import sys,json,subprocess
 T=json.load(open('animar/textos.json')); P=json.load(open('animar/posiciones.json'))
