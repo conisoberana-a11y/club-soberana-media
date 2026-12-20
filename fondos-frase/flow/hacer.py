@@ -14,7 +14,8 @@ for f in args:
     k=DUR/8.0
     vf=f"setpts={k}*PTS,minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1,trim=duration={DUR}" if k>1.01 else "fps=30"
     af=(f"atempo={1/k:.4f}," if k>1.01 else "")+f"afade=t=out:st={DUR-0.6}:d=0.6,atrim=duration={DUR}"
-    subprocess.run(['ffmpeg','-v','error','-y','-i',src,'-vf',vf,'-af',af,'-c:v','libx264','-crf','16','-preset','medium','-c:a','aac','-b:a','192k',lento],check=True)
+    if not os.path.exists(lento) or '--rehacer' in sys.argv:
+      subprocess.run(['ffmpeg','-v','error','-y','-i',src,'-vf',vf,'-af',af,'-c:v','libx264','-crf','16','-preset','medium','-c:a','aac','-b:a','192k',lento],check=True)
     pos=P.get(f,[90,190]); x,y=pos[0],pos[1]; claro=pos[2] if len(pos)>2 else None
     out=f'animar/final/frase-{f}.mp4' if '--prueba' not in sys.argv else f'flow/prueba-{f}-{int(DUR)}s.mp4'
     a={'video':lento,'audio':lento,'bloques':T[f],'x':x,'y':y,'claro':claro,'salida':out}
