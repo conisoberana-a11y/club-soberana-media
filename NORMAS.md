@@ -441,3 +441,7 @@ Conclusiones:
 - Coni cree que «Muse» está subiendo y programando Shorts en el YouTube de Club Soberana (con marca «conisoler» o «club.soberana»), y Meta también publica algunos reels. Claude no los controla.
 - En la revisión de cada lunes: mirar lo que han publicado Muse y Meta, avisar a Coni si algo no cumple las normas (p. ej. «sin pedir permiso», 1,2 mil visualizaciones en YouTube) y comprobar que no se dupliquen con los reels de Claude.
 - (19 dic, decisión de Coni) YouTube lo lleva SOLO Claude con Make (pestaña «YouTube» de la hoja, 11:00, dos días después de Club Soberana). Coni para Muse en YouTube.
+
+## TARJETAS DE CANVA A SALVO (20 dic 2026)
+- Coni quiere darse de baja de Canva. Antes, se exportaron en PNG 1080x1920 (calidad pro) las tarjetas verticales de la frase del día (columna J de Untitled) del 23 dic al 31 ene: fondos-frase/tarjetas-canva/canva-AAAA-MM-DD.png (39 tarjetas; el 31 dic no tiene diseño de Canva, su vídeo ya está hecho en frase-dia/). Las anteriores ya estaban en fondos-frase/animar/.
+- A partir de ahora, para animar la frase del día usar estas tarjetas, no Canva. Recomendado a Coni: cancelar solo la suscripción de pago, sin borrar la cuenta.
