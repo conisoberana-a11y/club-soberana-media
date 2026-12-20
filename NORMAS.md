@@ -445,3 +445,9 @@ Conclusiones:
 ## TARJETAS DE CANVA A SALVO (20 dic 2026)
 - Coni quiere darse de baja de Canva. Antes, se exportaron en PNG 1080x1920 (calidad pro) las tarjetas verticales de la frase del día (columna J de Untitled) del 23 dic al 31 ene: fondos-frase/tarjetas-canva/canva-AAAA-MM-DD.png (39 tarjetas; el 31 dic no tiene diseño de Canva, su vídeo ya está hecho en frase-dia/). Las anteriores ya estaban en fondos-frase/animar/.
 - A partir de ahora, para animar la frase del día usar estas tarjetas, no Canva. Recomendado a Coni: cancelar solo la suscripción de pago, sin borrar la cuenta.
+
+## ETIQUETA «HECHO CON IA» (Coni, 20 dic 2026)
+- Todo lo que lleve imágenes o vídeos hechos con IA (tarjetas de la frase del día, fondos de Flow) se publica con la etiqueta de IA.
+- Metricool: en las historias, instagramData.isAiGenerated = true (Facebook no tiene esa opción). Si algún día va un vídeo de IA a TikTok: tiktokData.isAigc = true; a YouTube: youtubeData.isAiGeneratedContent = true. Hecho el 20 dic en las historias del 21, 23, 26 y 30 dic.
+- Make: los módulos de Instagram y Facebook NO tienen el interruptor de IA. Pendiente de decisión de Coni: añadir una línea en el copy.
+- Los reels con fotos y vídeos reales de Coni NO son IA y no llevan la etiqueta.
