@@ -465,3 +465,4 @@ Conclusiones:
 - A Coni le gustan los sonidos propios de Flow (pájaros, fuego, agua…). Las frases nuevas hechas con Flow se montan CON SU SONIDO ORIGINAL de Flow, sin la música de la web. Si más adelante decide cambiar alguna, se hará entonces.
 - Al pasar de 8 a 16 s, el sonido no debe notarse cortado ni en bucle evidente: alargarlo con un fundido cruzado suave y fundido solo en el último medio segundo. Revisar escuchándolo antes de programar.
 - Las frases ya montadas y programadas se quedan como están.
+- Duración (Coni, 20 dic): 12 s a cámara lenta suave (flow/hacer.py --dur 12). Texto arriba a la izquierda (x 90, y 190).
