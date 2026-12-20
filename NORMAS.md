@@ -451,3 +451,9 @@ Conclusiones:
 - Metricool: en las historias, instagramData.isAiGenerated = true (Facebook no tiene esa opción). Si algún día va un vídeo de IA a TikTok: tiktokData.isAigc = true; a YouTube: youtubeData.isAiGeneratedContent = true. Hecho el 20 dic en las historias del 21, 23, 26 y 30 dic.
 - Make: los módulos de Instagram y Facebook NO tienen el interruptor de IA. Coni (20 dic): NO añadir ninguna línea de «hecho con IA» en el copy. Las frases de Make salen sin etiqueta.
 - Los reels con fotos y vídeos reales de Coni NO son IA y no llevan la etiqueta.
+
+## TODAS LAS FRASES CON FLOW (Coni, 20 dic 2026)
+- Coni NO quiere que todas salgan con motas de polvo (animar_gratis.py). Quiere que todas sean animaciones de Flow, como las 18 que ya hay.
+- Proceso: Claude prepara la descripción de Flow de cada día (sin repetir escenas ya usadas: tazas de té, pan, cortina, lavanda, libreta, tela de lino, regalo, camino, agua con limón, piedras, columpio, farolillo, puerta, sombras de hojas), Coni la genera (vertical 9:16, 8 s, 24 puntos) y la sube a Drive «Fondos frase del día / Animados», y Claude la monta (minterpolate a 16 s + montar.py + música de la web).
+- Las versiones con motas (24, 25, 27, 28 y 29 dic) quedan solo como reserva por si no llega el vídeo de Flow a tiempo.
+- Descripciones dadas el 20 dic: 24 reloj de arena, 25 plumeros de pampa con brisa, 27 sillón junto a la chimenea, 28 cartas antiguas y rosas secas, 29 vela y toallas con vapor de baño, 31 copa de cava con nieve, 1 ene escarcha que se derrite.
