@@ -460,3 +460,8 @@ Conclusiones:
 - 24 ene: la tarjeta decía «Sola llego rápido. Acompañada llego más lejos.» Coni aprobó (20 dic) cambiarla por «Por mi cuenta llego rápido. Acompañada llego más lejos.» (el texto lo pone montar.py sobre el vídeo de Flow; revisar también el copy de la columna F).
 - Descripciones de Flow dadas el 20 dic para enero: tanda 1 (3, 4, 5, 7, 8, 10, 11, 12, 14, 15) y tanda 2 (17, 18, 19, 21, 22, 24, 25, 26, 28, 29, 31). Los días 2, 6, 9, 13, 16, 20, 23, 27 y 30 ya tenían Flow.
 - Documento en Drive con las 28 descripciones (carpeta «Fondos frase del día»): https://docs.google.com/document/d/1KeKZ4DfmP3D6YNEfUvi3gXqCyfqBCLgfQNcLZ7IhABw/edit (copia en fondos-frase/flow/).
+
+## SONIDO DE LAS FRASES DE FLOW (Coni, 20 dic 2026)
+- A Coni le gustan los sonidos propios de Flow (pájaros, fuego, agua…). Las frases nuevas hechas con Flow se montan CON SU SONIDO ORIGINAL de Flow, sin la música de la web. Si más adelante decide cambiar alguna, se hará entonces.
+- Al pasar de 8 a 16 s, el sonido no debe notarse cortado ni en bucle evidente: alargarlo con un fundido cruzado suave y fundido solo en el último medio segundo. Revisar escuchándolo antes de programar.
+- Las frases ya montadas y programadas se quedan como están.
