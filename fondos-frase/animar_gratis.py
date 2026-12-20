@@ -27,7 +27,7 @@ for f in range(FPS*T):
         a=0.35+0.65*(0.5+0.5*np.sin(t*fr[i]*2+ph[i]))
         cv2.circle(lay,(int(px[i]),int(py[i])),int(r[i]),float(a),-1,lineType=cv2.LINE_AA)
     lay=cv2.GaussianBlur(lay,(0,0),2.2)[...,None]
-    col=np.array([235,245,255],np.float32) if not nieve else np.array([255,255,255],np.float32)
+    col=np.array(P.get('col',[235,245,255]),np.float32) if not nieve else np.array([255,255,255],np.float32)
     fr_img=fr_img*(1-lay*0.8)+col*lay*0.8
     z=1+0.035*f/(FPS*T); M=cv2.getRotationMatrix2D((W/2,H*0.55),0,z)
     fr_img=cv2.warpAffine(np.clip(fr_img,0,255).astype(np.uint8),M,(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT)
