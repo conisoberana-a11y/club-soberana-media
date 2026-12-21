@@ -10,6 +10,7 @@ AQUI=os.path.dirname(os.path.abspath(__file__))
 W,H=1080,1920
 FT=os.path.join(AQUI,'fuentes','Lora-SemiBold.ttf')
 FS=os.path.join(AQUI,'fuentes','SourceSans-SemiBold.ttf')
+HANDLE_Y=1480
 def font(p,s,peso=None):
     return ImageFont.truetype(p,s)
 def overlay(frame, pequeno, grande, orden, out, x=90, y=300, bloques=None, claro=None):
@@ -34,7 +35,13 @@ def overlay(frame, pequeno, grande, orden, out, x=90, y=300, bloques=None, claro
     halo=(250,244,236) if claro else (20,14,10)
     sh=Image.new('RGBA',(W,H),halo+(0,)); sh.putalpha(m); im=Image.alpha_composite(im,sh); d=ImageDraw.Draw(im)
     for t,f,c,y0 in items: d.text((x,y0),t,font=f,fill=c+(255,))
-    d.text((x if x<400 else 90,1700),'@club.soberana',font=fh,fill=c1+(255,))
+    # @club.soberana abajo, por encima de la zona que tapa Instagram, legible siempre
+    hx,hy=130,HANDLE_Y
+    hreg=bg.crop((hx,hy,hx+360,hy+50)); hl=sum(hreg.getdata())/(360*50)
+    hc=(74,46,20) if hl>150 else (250,240,228); hs=(250,244,236) if hl>150 else (20,14,10)
+    hm=Image.new('L',(W,H),0); ImageDraw.Draw(hm).rounded_rectangle((hx-24,hy-8,hx+ImageDraw.Draw(hm).textlength('@club.soberana',font=fh)+24,hy+52),radius=26,fill=110)
+    hm=hm.filter(ImageFilter.GaussianBlur(22)); hsh=Image.new('RGBA',(W,H),hs+(0,)); hsh.putalpha(hm); im=Image.alpha_composite(im,hsh); d=ImageDraw.Draw(im)
+    d.text((hx,hy),'@club.soberana',font=fh,fill=hc+(255,))
     im.save(out)
 def main(a):
     v=a.get('video') or os.path.join(AQUI,'lentos',a['fondo']+'.mp4')
