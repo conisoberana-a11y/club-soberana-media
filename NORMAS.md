@@ -467,3 +467,10 @@ Conclusiones:
 - Las frases ya montadas y programadas se quedan como están.
 - Duración (Coni, 20 dic): 12 s a cámara lenta suave (flow/hacer.py --dur 12). Texto arriba a la izquierda (x 90, y 190).
 - ESTILO DEL TEXTO (Coni, 21 dic): «como la del jarrón». Frase más grande (ESCALA 1.3 en frase_video.py), más centrada y separada de los bordes, y @club.soberana abajo a la izquierda (y 1600), un poco más grande y siempre legible. Nunca pegada arriba (los iconos de Instagram la tapan). Revisar cada vídeo: que la frase no tape lo principal.
+
+## NORMA FIJA: ESTILO DEL TEXTO EN LAS FRASES DEL DÍA (Coni, 21 dic 2026)
+- Siempre «como la del jarrón»: frase GRANDE (ESCALA 1.3 en fondos-frase/frase_video.py), bien centrada y separada de los bordes (x ≈ 110), nunca pegada arriba ni a la izquierda (los iconos de Instagram la tapan).
+- Primeras líneas en letra normal y la palabra clave grande con la tipografía elegante (Lora).
+- @club.soberana SIEMPRE abajo a la izquierda (y ≈ 1600), un poco más grande y legible, con sombra suave. Nunca se puede olvidar.
+- Color automático: marrón sobre fondo claro, crema sobre fondo oscuro. Revisar cada vídeo a 2 y 10 s: que se lea y que no tape lo principal; si no, mover la frase (flow/posiciones.json).
+- Enseñar a Coni antes de publicar cualquier cambio de estilo.
