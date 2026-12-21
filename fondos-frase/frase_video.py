@@ -10,7 +10,8 @@ AQUI=os.path.dirname(os.path.abspath(__file__))
 W,H=1080,1920
 FT=os.path.join(AQUI,'fuentes','Lora-SemiBold.ttf')
 FS=os.path.join(AQUI,'fuentes','SourceSans-SemiBold.ttf')
-HANDLE_Y=1480
+HANDLE_Y=1560
+HANDLE_RIGHT=930  # firma a la derecha, a salvo de los iconos de Instagram
 def font(p,s,peso=None):
     return ImageFont.truetype(p,s)
 def overlay(frame, pequeno, grande, orden, out, x=90, y=300, bloques=None, claro=None):
@@ -36,8 +37,8 @@ def overlay(frame, pequeno, grande, orden, out, x=90, y=300, bloques=None, claro
     sh=Image.new('RGBA',(W,H),halo+(0,)); sh.putalpha(m); im=Image.alpha_composite(im,sh); d=ImageDraw.Draw(im)
     for t,f,c,y0 in items: d.text((x,y0),t,font=f,fill=c+(255,))
     # @club.soberana abajo, por encima de la zona que tapa Instagram, legible siempre
-    hx,hy=130,HANDLE_Y
-    hreg=bg.crop((hx,hy,hx+360,hy+50)); hl=sum(hreg.getdata())/(360*50)
+    _tw=ImageDraw.Draw(Image.new('L',(10,10))).textlength('@club.soberana',font=fh); hx,hy=int(HANDLE_RIGHT-_tw),HANDLE_Y
+    hreg=bg.crop((hx,hy,hx+360,hy+50)); hl=sum(hreg.get_flattened_data() if hasattr(hreg,'get_flattened_data') else hreg.getdata())/(360*50)
     hc=(74,46,20) if hl>150 else (250,240,228); hs=(250,244,236) if hl>150 else (20,14,10)
     hm=Image.new('L',(W,H),0); ImageDraw.Draw(hm).rounded_rectangle((hx-24,hy-8,hx+ImageDraw.Draw(hm).textlength('@club.soberana',font=fh)+24,hy+52),radius=26,fill=110)
     hm=hm.filter(ImageFilter.GaussianBlur(22)); hsh=Image.new('RGBA',(W,H),hs+(0,)); hsh.putalpha(hm); im=Image.alpha_composite(im,hsh); d=ImageDraw.Draw(im)
