@@ -307,3 +307,6 @@ Lote nuevo (sin Coni, ambiente del mercado): 1385, 1387 (caras en primer plano, 
 ## 19 dic: «Carta a la mujer que fui» versión EMOTIVA (reels-sin-musica/carta_navidad_emotiva.json, reel_carta_navidad_emotiva.mp4)
 Mismos vídeos que la versión del 11 dic (IMG_0959, IMG_8351, IMG_8488, 35F4B160, IMG_1367), frases nuevas:
 «Querida mujer que fui: hoy te escribo con ternura.» / «Tú, que lo dabas todo para que no faltara nada, ¿quién cuidaba de ti?» / «Ojalá alguien te hubiera dicho «tú también importas».» / «Gracias por no rendirte: todo lo que soy hoy empezó en ti.» / «¿Qué le dirías tú a la mujer que fuiste?» (Mándaselo a la amiga que estuvo contigo). Pendiente de aprobación y música.
+
+## 21 dic: «Carta a la mujer que fui» versión larga y emotiva, 7 escenas (reels-sin-musica/carta_7.json, reel_carta_7.mp4). Sale el jueves 24 dic (Nochebuena) 18:30 cuando llegue la música de Coni.
+Piezas: IMG_3990 (balcón nieve albornoz), IMG_1501 (balcón albornoz taza), IMG_6117 (terraza noche copa), IMG_1800 (hotel palmeras pensativa), IMG_2692 (manos barbilla), IMG_6087 (terraza noche sonrisa), vídeo IMG_1433 (noche luces bufanda girando). Las piezas de la versión anterior (IMG_0959, IMG_8351, IMG_8488, 35F4B160, IMG_1367) quedan LIBRES.
