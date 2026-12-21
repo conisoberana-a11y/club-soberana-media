@@ -16,7 +16,7 @@ for f in args:
     af=(f"atempo={1/k:.4f}," if k>1.01 else "")+f"afade=t=out:st={DUR-0.6}:d=0.6,atrim=duration={DUR}"
     if not os.path.exists(lento) or '--rehacer' in sys.argv:
       subprocess.run(['ffmpeg','-v','error','-y','-i',src,'-vf',vf,'-af',af,'-c:v','libx264','-crf','16','-preset','medium','-c:a','aac','-b:a','192k',lento],check=True)
-    pos=P.get(f,[90,190]); x,y=pos[0],pos[1]; claro=pos[2] if len(pos)>2 else None
+    pos=P.get(f,[110,480]); x,y=pos[0],pos[1]; claro=pos[2] if len(pos)>2 else None
     out=f'animar/final/frase-{f}.mp4' if '--prueba' not in sys.argv else f'flow/prueba-{f}-{int(DUR)}s.mp4'
     a={'video':lento,'audio':lento,'bloques':T[f],'x':x,'y':y,'claro':claro,'salida':out}
     subprocess.run(['python3','frase_video.py',json.dumps(a)],check=True)
