@@ -310,3 +310,4 @@ Mismos vídeos que la versión del 11 dic (IMG_0959, IMG_8351, IMG_8488, 35F4B16
 
 ## 21 dic: «Carta a la mujer que fui» versión larga y emotiva, 7 escenas (reels-sin-musica/carta_7.json, reel_carta_7.mp4). Sale el jueves 24 dic (Nochebuena) 18:30 cuando llegue la música de Coni.
 Piezas: IMG_3990 (balcón nieve albornoz), IMG_1501 (balcón albornoz taza), IMG_6117 (terraza noche copa), IMG_1800 (hotel palmeras pensativa), IMG_2692 (manos barbilla), IMG_6087 (terraza noche sonrisa), vídeo IMG_1433 (noche luces bufanda girando). Las piezas de la versión anterior (IMG_0959, IMG_8351, IMG_8488, 35F4B160, IMG_1367) quedan LIBRES.
+- 21 dic: «Lo que me llevo de este año» (27 dic): la última escena cambia IMG_2667 (vuelve a LIBRE) por EA1FEAD5 (lago, abrigo negro, sol detrás), elegida por Coni.
