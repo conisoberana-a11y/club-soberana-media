@@ -466,3 +466,4 @@ Conclusiones:
 - Al pasar de 8 a 16 s, el sonido no debe notarse cortado ni en bucle evidente: alargarlo con un fundido cruzado suave y fundido solo en el último medio segundo. Revisar escuchándolo antes de programar.
 - Las frases ya montadas y programadas se quedan como están.
 - Duración (Coni, 20 dic): 12 s a cámara lenta suave (flow/hacer.py --dur 12). Texto arriba a la izquierda (x 90, y 190).
+- ESTILO DEL TEXTO (Coni, 21 dic): «como la del jarrón». Frase más grande (ESCALA 1.3 en frase_video.py), más centrada y separada de los bordes, y @club.soberana abajo a la izquierda (y 1600), un poco más grande y siempre legible. Nunca pegada arriba (los iconos de Instagram la tapan). Revisar cada vídeo: que la frase no tape lo principal.

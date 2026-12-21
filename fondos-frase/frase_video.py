@@ -12,8 +12,8 @@ FT=os.path.join(AQUI,'fuentes','Lora-SemiBold.ttf')
 FS=os.path.join(AQUI,'fuentes','SourceSans-SemiBold.ttf')
 HANDLE_Y=1560
 HANDLE_RIGHT=930
-ESCALA=float(os.environ.get('ESCALA','1'))
-HANDLE_IZQ=os.environ.get('HANDLE_IZQ')  # firma a la derecha, a salvo de los iconos de Instagram
+ESCALA=float(os.environ.get('ESCALA','1.3'))  # estilo B aprobado por Coni (21 dic): como la del jarrón
+HANDLE_IZQ=os.environ.get('HANDLE_IZQ','1600')  # firma a la derecha, a salvo de los iconos de Instagram
 def font(p,s,peso=None):
     return ImageFont.truetype(p,s)
 def overlay(frame, pequeno, grande, orden, out, x=90, y=300, bloques=None, claro=None):
@@ -21,7 +21,7 @@ def overlay(frame, pequeno, grande, orden, out, x=90, y=300, bloques=None, claro
     reg=bg.crop((x,y,x+800,y+420)); lum=sum(reg.get_flattened_data() if hasattr(reg,'get_flattened_data') else reg.getdata())/(800*420)
     if claro is None: claro=lum>150
     c1=(74,46,20) if claro else (250,240,228); c2=(131,98,64) if claro else (255,248,238)
-    fs=font(FS,int(50*ESCALA),600); fb=font(FT,int(112*ESCALA),600); fh=font(FS,int(36*(1.25 if os.environ.get('HANDLE_IZQ') else 1)),600)
+    fs=font(FS,int(50*ESCALA),600); fb=font(FT,int(112*ESCALA),600); fh=font(FS,int(36*(1.25 if HANDLE_IZQ else 1)),600)
     items=[]; yy=y
     if not bloques:
         bloques=[('p',pequeno),('g',grande)] if orden!='grande_arriba' else [('g',grande),('p',pequeno)]
