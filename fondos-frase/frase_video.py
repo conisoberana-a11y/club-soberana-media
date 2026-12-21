@@ -39,7 +39,7 @@ def overlay(frame, pequeno, grande, orden, out, x=90, y=300, bloques=None, claro
         return out
     for i,(k,lineas) in enumerate(bloques):
         f0=fs if k=='p' else fb
-        if any(_d.textlength(l,font=f0)>maxw for l in lineas): lineas=rehacer(lineas,f0)
+        if any(_d.textlength(l,font=f0)>maxw for l in lineas) and not (k=='g' and os.environ.get('NO_PARTIR')): lineas=rehacer(lineas,f0)
         for l in lineas:
             f,c,paso=(fs,c1,int(66*ESCALA)) if k=='p' else (fb,c2,int(128*ESCALA))
             if k=='g' and _d.textlength(l,font=f)>maxw:

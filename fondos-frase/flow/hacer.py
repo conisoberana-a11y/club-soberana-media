@@ -20,5 +20,6 @@ for f in args:
     out=f'animar/final/frase-{f}.mp4' if '--prueba' not in sys.argv else f'flow/prueba-{f}-{int(DUR)}s.mp4'
     a={'video':lento,'audio':lento,'bloques':T[f],'x':x,'y':y,'claro':claro,'salida':out}
     env=dict(os.environ)
-    if len(pos)>3 and pos[3]: env['HANDLE_IZQ']=str(pos[3])  # firma más abajo si arriba tapa algo bonito
+    if len(pos)>3 and pos[3]: env['HANDLE_IZQ']=str(pos[3])
+    if len(pos)>4 and pos[4]=='encoger': env['NO_PARTIR']='1'  # la palabra grande en una sola línea, algo más pequeña  # firma más abajo si arriba tapa algo bonito
     subprocess.run(['python3','frase_video.py',json.dumps(a)],check=True,env=env)
