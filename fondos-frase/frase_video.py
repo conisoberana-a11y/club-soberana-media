@@ -11,7 +11,9 @@ W,H=1080,1920
 FT=os.path.join(AQUI,'fuentes','Lora-SemiBold.ttf')
 FS=os.path.join(AQUI,'fuentes','SourceSans-SemiBold.ttf')
 HANDLE_Y=1560
-HANDLE_RIGHT=930  # firma a la derecha, a salvo de los iconos de Instagram
+HANDLE_RIGHT=930
+ESCALA=float(os.environ.get('ESCALA','1'))
+HANDLE_IZQ=os.environ.get('HANDLE_IZQ')  # firma a la derecha, a salvo de los iconos de Instagram
 def font(p,s,peso=None):
     return ImageFont.truetype(p,s)
 def overlay(frame, pequeno, grande, orden, out, x=90, y=300, bloques=None, claro=None):
@@ -19,13 +21,13 @@ def overlay(frame, pequeno, grande, orden, out, x=90, y=300, bloques=None, claro
     reg=bg.crop((x,y,x+800,y+420)); lum=sum(reg.get_flattened_data() if hasattr(reg,'get_flattened_data') else reg.getdata())/(800*420)
     if claro is None: claro=lum>150
     c1=(74,46,20) if claro else (250,240,228); c2=(131,98,64) if claro else (255,248,238)
-    fs=font(FS,50,600); fb=font(FT,112,600); fh=font(FS,36,600)
+    fs=font(FS,int(50*ESCALA),600); fb=font(FT,int(112*ESCALA),600); fh=font(FS,int(36*(1.25 if os.environ.get('HANDLE_IZQ') else 1)),600)
     items=[]; yy=y
     if not bloques:
         bloques=[('p',pequeno),('g',grande)] if orden!='grande_arriba' else [('g',grande),('p',pequeno)]
     for i,(k,lineas) in enumerate(bloques):
         for l in lineas:
-            f,c,paso=(fs,c1,66) if k=='p' else (fb,c2,128)
+            f,c,paso=(fs,c1,int(66*ESCALA)) if k=='p' else (fb,c2,int(128*ESCALA))
             items.append((l,f,c,yy)); yy+=paso
         yy+=14
     im=Image.new('RGBA',(W,H),(0,0,0,0))
@@ -37,7 +39,7 @@ def overlay(frame, pequeno, grande, orden, out, x=90, y=300, bloques=None, claro
     sh=Image.new('RGBA',(W,H),halo+(0,)); sh.putalpha(m); im=Image.alpha_composite(im,sh); d=ImageDraw.Draw(im)
     for t,f,c,y0 in items: d.text((x,y0),t,font=f,fill=c+(255,))
     # @club.soberana abajo, por encima de la zona que tapa Instagram, legible siempre
-    _tw=ImageDraw.Draw(Image.new('L',(10,10))).textlength('@club.soberana',font=fh); hx,hy=int(HANDLE_RIGHT-_tw),HANDLE_Y
+    _tw=ImageDraw.Draw(Image.new('L',(10,10))).textlength('@club.soberana',font=fh); hx,hy=(int(HANDLE_RIGHT-_tw),HANDLE_Y) if not HANDLE_IZQ else (x,int(HANDLE_IZQ))
     hreg=bg.crop((hx,hy,hx+360,hy+50)); hl=sum(hreg.get_flattened_data() if hasattr(hreg,'get_flattened_data') else hreg.getdata())/(360*50)
     hc=(74,46,20) if hl>150 else (250,240,228); hs=(250,244,236) if hl>150 else (20,14,10)
     hm=Image.new('L',(W,H),0); ImageDraw.Draw(hm).rounded_rectangle((hx-24,hy-8,hx+ImageDraw.Draw(hm).textlength('@club.soberana',font=fh)+24,hy+52),radius=26,fill=110)
