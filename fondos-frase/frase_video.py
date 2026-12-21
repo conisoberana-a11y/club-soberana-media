@@ -14,7 +14,7 @@ HANDLE_Y=1560
 MARGEN_DER=190
 HANDLE_RIGHT=930
 ESCALA=float(os.environ.get('ESCALA','1.3'))  # estilo B aprobado por Coni (21 dic): como la del jarrón
-HANDLE_IZQ=os.environ.get('HANDLE_IZQ','1545')  # firma a la derecha, a salvo de los iconos de Instagram
+HANDLE_IZQ=os.environ.get('HANDLE_IZQ','1590')  # firma a la derecha, a salvo de los iconos de Instagram
 def font(p,s,peso=None):
     return ImageFont.truetype(p,s)
 def overlay(frame, pequeno, grande, orden, out, x=90, y=300, bloques=None, claro=None):
