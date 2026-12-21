@@ -51,7 +51,7 @@ def overlay(frame, pequeno, grande, orden, out, x=90, y=300, bloques=None, claro
     im=Image.new('RGBA',(W,H),(0,0,0,0))
     m=Image.new('L',(W,H),0); dm=ImageDraw.Draw(m)
     for t,f,c,y0 in items:
-        tw=dm.textlength(t,font=f); dm.rounded_rectangle((x-30,y0-10,x+tw+30,y0+f.size*1.25),radius=30,fill=90 if claro else 70)
+        tw=dm.textlength(t,font=f); dm.rounded_rectangle((x-30,y0-10,x+tw+30,y0+f.size*1.25),radius=30,fill=int(os.environ.get('HALO',90 if claro else 70)))
     m=m.filter(ImageFilter.GaussianBlur(40))
     halo=(250,244,236) if claro else (20,14,10)
     sh=Image.new('RGBA',(W,H),halo+(0,)); sh.putalpha(m); im=Image.alpha_composite(im,sh); d=ImageDraw.Draw(im)
