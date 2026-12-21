@@ -11,23 +11,41 @@ W,H=1080,1920
 FT=os.path.join(AQUI,'fuentes','Lora-SemiBold.ttf')
 FS=os.path.join(AQUI,'fuentes','SourceSans-SemiBold.ttf')
 HANDLE_Y=1560
+MARGEN_DER=190
 HANDLE_RIGHT=930
 ESCALA=float(os.environ.get('ESCALA','1.3'))  # estilo B aprobado por Coni (21 dic): como la del jarrón
-HANDLE_IZQ=os.environ.get('HANDLE_IZQ','1600')  # firma a la derecha, a salvo de los iconos de Instagram
+HANDLE_IZQ=os.environ.get('HANDLE_IZQ','1545')  # firma a la derecha, a salvo de los iconos de Instagram
 def font(p,s,peso=None):
     return ImageFont.truetype(p,s)
 def overlay(frame, pequeno, grande, orden, out, x=90, y=300, bloques=None, claro=None):
     bg=Image.open(frame).convert('L').resize((W,H))
     reg=bg.crop((x,y,x+800,y+420)); lum=sum(reg.get_flattened_data() if hasattr(reg,'get_flattened_data') else reg.getdata())/(800*420)
     if claro is None: claro=lum>150
-    c1=(74,46,20) if claro else (250,240,228); c2=(131,98,64) if claro else (255,248,238)
+    c1=(74,46,20) if claro else (250,240,228); c2=(74,46,20) if claro else (255,248,238)
     fs=font(FS,int(50*ESCALA),600); fb=font(FT,int(112*ESCALA),600); fh=font(FS,int(36*(1.25 if HANDLE_IZQ else 1)),600)
     items=[]; yy=y
     if not bloques:
         bloques=[('p',pequeno),('g',grande)] if orden!='grande_arriba' else [('g',grande),('p',pequeno)]
+    # margen seguro: el móvil recorta unos 95 px por cada lado en Reels a pantalla completa
+    maxw=W-x-MARGEN_DER
+    _d=ImageDraw.Draw(Image.new('L',(10,10)))
+    def rehacer(lineas,f):
+        pal=' '.join(lineas).split(); out=[]; cur=''
+        for w in pal:
+            t=(cur+' '+w).strip()
+            if _d.textlength(t,font=f)<=maxw or not cur: cur=t
+            else: out.append(cur); cur=w
+        if cur: out.append(cur)
+        return out
     for i,(k,lineas) in enumerate(bloques):
+        f0=fs if k=='p' else fb
+        if any(_d.textlength(l,font=f0)>maxw for l in lineas): lineas=rehacer(lineas,f0)
         for l in lineas:
             f,c,paso=(fs,c1,int(66*ESCALA)) if k=='p' else (fb,c2,int(128*ESCALA))
+            if k=='g' and _d.textlength(l,font=f)>maxw:
+                t=int(112*ESCALA)
+                while t>60 and _d.textlength(l,font=font(FT,t))>maxw: t-=4
+                f=font(FT,t)
             items.append((l,f,c,yy)); yy+=paso
         yy+=14
     im=Image.new('RGBA',(W,H),(0,0,0,0))
