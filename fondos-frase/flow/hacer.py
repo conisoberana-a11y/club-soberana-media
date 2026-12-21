@@ -19,4 +19,6 @@ for f in args:
     pos=P.get(f,[190,340]); x,y=pos[0],pos[1]; claro=pos[2] if len(pos)>2 else None
     out=f'animar/final/frase-{f}.mp4' if '--prueba' not in sys.argv else f'flow/prueba-{f}-{int(DUR)}s.mp4'
     a={'video':lento,'audio':lento,'bloques':T[f],'x':x,'y':y,'claro':claro,'salida':out}
-    subprocess.run(['python3','frase_video.py',json.dumps(a)],check=True)
+    env=dict(os.environ)
+    if len(pos)>3 and pos[3]: env['HANDLE_IZQ']=str(pos[3])  # firma más abajo si arriba tapa algo bonito
+    subprocess.run(['python3','frase_video.py',json.dumps(a)],check=True,env=env)
