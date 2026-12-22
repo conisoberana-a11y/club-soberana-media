@@ -477,3 +477,7 @@ Conclusiones:
 - ZONA SEGURA (Coni, 21 dic): el móvil recorta unos 95 px por cada lado en Reels a pantalla completa, y Facebook enseña el vídeo en el feed recortado a 4:5 (quita unos 285 px arriba y abajo). Por eso: texto desde x ≈ 190 y hasta 190 px del borde derecho (se reparte solo en más líneas), primera línea hacia y ≈ 340 (arriba, sin pegarse, «un poco más arriba que en medio»), @club.soberana en x ≈ 190, y ≈ 1612 (Coni, 21 dic: lo prefiere más abajo en todas, aunque en el muro de Facebook se corte un poco). El color automático le gusta (crema en fondos oscuros).
 - La firma @club.soberana va abajo (y ≈ 1612) en todas (Coni, 21 dic).
 - CORRECCIÓN (21 dic): las frases del 17, 18 y 19 ene estaban desplazadas un día. Bien: 16 «La paz no se encuentra. Se elige.» (Flow antiguo), 17 «El silencio no está vacío. Es espacio para escucharme.» (lago), 18 «Mi edad no es un límite. Es mi experiencia.» (OLIVO), 19 «Cuando dudo de mí, recuerdo todo lo que ya he superado.» (BOSQUE NEVADO). Textos de los pendientes ya en flow/textos.json.
+
+## FRASES FLOW 22 DIC (aprobadas por Coni)
+Montadas y aprobadas: 31 dic (cava, ESCALA=1.0 porque el texto es largo y la copa crece), 3 ene (río, texto oscuro), 8 ene (cintas), 18 ene (olivo), 19 ene (bosque nevado, texto oscuro, «ya he» en línea propia), 21 ene (prado), 29 ene (barca).
+Si se rehace la del 31 dic: `ESCALA=1.0 python3 flow/hacer.py 2026-12-31`.
