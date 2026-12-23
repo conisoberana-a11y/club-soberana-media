@@ -481,3 +481,6 @@ Conclusiones:
 ## FRASES FLOW 22 DIC (aprobadas por Coni)
 Montadas y aprobadas: 31 dic (cava, ESCALA=1.0 porque el texto es largo y la copa crece), 3 ene (río, texto oscuro), 8 ene (cintas), 18 ene (olivo), 19 ene (bosque nevado, texto oscuro, «ya he» en línea propia), 21 ene (prado), 29 ene (barca).
 Si se rehace la del 31 dic: `ESCALA=1.0 python3 flow/hacer.py 2026-12-31`.
+
+## ETIQUETA DE IA EN LAS FRASES QUE PUBLICA MAKE (Coni, 23 dic)
+Make no tiene casilla «Hecho con IA» (ni en el reel de Instagram ni en el vídeo de Facebook). Coni lo eligió así: cuando Instagram le mande el aviso «Añadir una etiqueta de IA», ella pulsa el botón azul. No pasar las frases a Metricool (no caben en el límite de 20 al mes) ni probar otras vías sin preguntarle.
