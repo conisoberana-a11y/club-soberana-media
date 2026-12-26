@@ -5,8 +5,52 @@
  "sombra": 150,
  "segments": [
   {
+   "clip": "/home/user/club-soberana-media/fotos-coni/recortes/IMG_2288-espejo-vestido-blanco_nitida.jpg",
+   "d": 0.6,
+   "fx": "cas=0.55,eq=contrast=1.08:saturation=1.18:gamma=1.04",
+   "overlays": [
+    {
+     "lines": [
+      [
+       [
+        "Querida mujer que fui:",
+        [
+         255,
+         255,
+         255
+        ]
+       ]
+      ]
+     ],
+     "size": 58,
+     "auto": false,
+     "y": 1150,
+     "align": "center"
+    },
+    {
+     "lines": [
+      [
+       [
+        "hoy te escribo con ternura.",
+        [
+         232,
+         168,
+         90
+        ]
+       ]
+      ]
+     ],
+     "size": 66,
+     "auto": false,
+     "y": 1268,
+     "align": "center",
+     "raya": true
+    }
+   ]
+  },
+  {
    "clip": "fotos-coni/recortes/IMG_3990-albornoz-balcon-nieve-mirando-montana_nitida.jpg",
-   "d": 4.4,
+   "d": 3.8,
    "fx": "cas=0.55,eq=contrast=1.08:saturation=1.18:gamma=1.04",
    "overlays": [
     {
