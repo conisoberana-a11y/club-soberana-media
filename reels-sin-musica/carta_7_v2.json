@@ -49,9 +49,9 @@
    ]
   },
   {
-   "clip": "fotos-coni/recortes/IMG_1501-balcon-montana-albornoz-taza_nitida.jpg",
+   "clip": "/home/user/club-soberana-media/fotos-coni/recortes/IMG_1501-balcon-albornoz-taza_belleza.jpg",
    "d": 4.4,
-   "fx": "cas=0.55,eq=contrast=1.08:saturation=1.18:gamma=1.04",
+   "fx": "eq=contrast=1.03:saturation=1.12:gamma=1.05",
    "overlays": [
     {
      "lines": [
