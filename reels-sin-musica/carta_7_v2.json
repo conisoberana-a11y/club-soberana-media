@@ -67,7 +67,7 @@
       ],
       [
        [
-        "para que no faltara nada:",
+        "con el corazón abierto:",
         [
          255,
          255,
@@ -85,7 +85,7 @@
      "lines": [
       [
        [
-        "hoy te toca descansar.",
+        "qué orgullosa estoy de ti.",
         [
          232,
          168,
@@ -136,6 +136,16 @@
          90
         ]
        ]
+      ],
+      [
+       [
+        "Y por todas las que vendrán.",
+        [
+         232,
+         168,
+         90
+        ]
+       ]
       ]
      ],
      "size": 64,
@@ -176,7 +186,7 @@
      "lines": [
       [
        [
-        "aunque estuvieras cansada.",
+        "sin esperar nada a cambio.",
         [
          232,
          168,
@@ -263,18 +273,38 @@
          255
         ]
        ]
+      ],
+      [
+       [
+        "en los momentos duros",
+        [
+         255,
+         255,
+         255
+        ]
+       ]
+      ],
+      [
+       [
+        "siempre supiste levantarte.",
+        [
+         255,
+         255,
+         255
+        ]
+       ]
       ]
      ],
      "size": 58,
      "auto": false,
-     "y": 1150,
+     "y": 1000,
      "align": "center"
     },
     {
      "lines": [
       [
        [
-        "todo lo que soy hoy",
+        "Todo lo que eres hoy",
         [
          232,
          168,

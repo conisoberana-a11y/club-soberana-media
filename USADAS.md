@@ -319,5 +319,5 @@ Liberadas: IMG_1939, IMG_8644, IMG_8724.
 
 ## Carta a la mujer que fui — versión 2 (26 dic, Coni)
 Se quedan las escenas 1, 2 y 4 (IMG_3990, IMG_1501, IMG_1800). Nuevas, vestido blanco de satén: vídeo IMG_2191 (decorando el árbol), foto IMG_2259 (salón, mano en la barbilla), vídeo IMG_2219 (caminando), foto IMG_2288 (espejo con el móvil).
-Escena 6 ahora dice «Has sido muy valiente: todo lo que soy hoy empezó en ti».
+Textos nuevos (Coni, 26 dic, sin cansancio ni queja): 2 «Tú, que lo dabas todo con el corazón abierto: qué orgullosa estoy de ti»; 3 «…preparada con tanto amor. Y por todas las que vendrán»; 4 «…sin esperar nada a cambio»; 6 «Has sido muy valiente: en los momentos duros siempre supiste levantarte. Todo lo que eres hoy empezó en ti».
 Liberadas: IMG_6117, IMG_2692, IMG_6087, IMG_1433. (Instagram y Facebook ya publicaron la versión 1 el 24 dic.)
