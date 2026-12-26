@@ -5,53 +5,9 @@
  "sombra": 150,
  "segments": [
   {
-   "clip": "/home/user/club-soberana-media/fotos-coni/recortes/IMG_2288-espejo-vestido-blanco_nitida.jpg",
-   "d": 0.6,
-   "fx": "cas=0.55,eq=contrast=1.08:saturation=1.18:gamma=1.04",
-   "overlays": [
-    {
-     "lines": [
-      [
-       [
-        "Querida mujer que fui:",
-        [
-         255,
-         255,
-         255
-        ]
-       ]
-      ]
-     ],
-     "size": 58,
-     "auto": false,
-     "y": 1150,
-     "align": "center"
-    },
-    {
-     "lines": [
-      [
-       [
-        "hoy te escribo con ternura.",
-        [
-         232,
-         168,
-         90
-        ]
-       ]
-      ]
-     ],
-     "size": 66,
-     "auto": false,
-     "y": 1268,
-     "align": "center",
-     "raya": true
-    }
-   ]
-  },
-  {
-   "clip": "fotos-coni/recortes/IMG_3990-albornoz-balcon-nieve-mirando-montana_nitida.jpg",
-   "d": 3.8,
-   "fx": "cas=0.55,eq=contrast=1.08:saturation=1.18:gamma=1.04",
+   "clip": "/home/user/club-soberana-media/fotos-coni/recortes/IMG_2288-espejo-sin-movil-IA_nitida.jpg",
+   "d": 4.4,
+   "fx": "cas=0.55,eq=contrast=1.06:saturation=1.12:gamma=1.03",
    "overlays": [
     {
      "lines": [
@@ -310,7 +266,7 @@
      "lines": [
       [
        [
-        "Has sido muy valiente:",
+        "Este año ha sido duro,",
         [
          255,
          255,
@@ -320,7 +276,7 @@
       ],
       [
        [
-        "en los momentos duros",
+        "y tú has sabido estar entera:",
         [
          255,
          255,
@@ -330,7 +286,7 @@
       ],
       [
        [
-        "siempre supiste levantarte.",
+        "con paciencia y con ternura.",
         [
          255,
          255,
@@ -348,17 +304,7 @@
      "lines": [
       [
        [
-        "Todo lo que eres hoy",
-        [
-         232,
-         168,
-         90
-        ]
-       ]
-      ],
-      [
-       [
-        "empezó en ti.",
+        "Has sido muy valiente.",
         [
          232,
          168,
@@ -379,15 +325,25 @@
    "pre": "hqdn3d=3:2:4:3"
   },
   {
-   "clip": "/home/user/club-soberana-media/fotos-coni/recortes/IMG_2288-espejo-vestido-blanco_nitida.jpg",
+   "clip": "fotos-coni/recortes/IMG_3990-albornoz-balcon-nieve-mirando-montana_nitida.jpg",
    "d": 5.0,
-   "fx": "cas=0.55,eq=contrast=1.06:saturation=1.12:gamma=1.03",
+   "fx": "cas=0.55,eq=contrast=1.08:saturation=1.18:gamma=1.04",
    "overlays": [
     {
      "lines": [
       [
        [
-        "¿Qué le dirías tú",
+        "Todo lo que eres hoy",
+        [
+         255,
+         255,
+         255
+        ]
+       ]
+      ],
+      [
+       [
+        "empezó en ti.",
         [
          255,
          255,
@@ -398,11 +354,21 @@
      ],
      "size": 58,
      "auto": false,
-     "y": 1150,
+     "y": 990,
      "align": "center"
     },
     {
      "lines": [
+      [
+       [
+        "¿Qué le dirías tú",
+        [
+         232,
+         168,
+         90
+        ]
+       ]
+      ],
       [
        [
         "a la mujer que fuiste?",
@@ -414,9 +380,9 @@
        ]
       ]
      ],
-     "size": 72,
+     "size": 64,
      "auto": false,
-     "y": 1268,
+     "y": 1170,
      "align": "center",
      "raya": true,
      "sub": "Mándaselo a la amiga que estuvo contigo."
